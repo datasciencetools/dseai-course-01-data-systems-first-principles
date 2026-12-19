@@ -1,0 +1,160 @@
+# DSEAI · Course 1 · Lesson 1 — The query that reads everything · ai/AUDIT.txt (verbatim; the trial machine's paths replaced)
+[instrument] data bytes = read/pread64 on data files (strace); seconds = best of 3 without strace, warm cache
+[tile] runA1 rc=0 data bytes     26,862 in 12 file(s) · 0.038 s · Average fare per trip   $20.14
+[tile] runA2 rc=0 data bytes     24,880 in 1 file(s) · 0.037 s · Average fare per trip: $20.15
+[tile] runA3 rc=0 data bytes    862,388 in 12 file(s) · 0.047 s · Average fare per trip: $20.14  (45,873,898 trips)
+[tile] runB1 rc=0 data bytes      8,177 in 1 file(s) · 0.034 s · Average fare per trip: $18.42   (48,722,573 trips)
+[tile] runB2 rc=0 data bytes     10,392 in 1 file(s) · 0.330 s · average fare per trip : $18.42   (48,722,573 trips; every row)
+[tile] runB3 rc=0 data bytes     10,367 in 1 file(s) · 0.033 s · Average fare per trip: $20.15   (45,852,334 trips)
+[next question: tips by payment type, 4 July] the vendor's CSV files (all an A run leaves to ask): data bytes 5,847,969,725 in 12 file(s) · 2.309 s · [(0, 34221, 0.17), (1, 40780, 4.34), (2, 9564, 0.0), (3, 686, 0.03), (4, 2934, 0.0)]
+[next question: tips by payment type, 4 July] the TLC's own Parquet files: data bytes    36,105,462 in 12 file(s) · 0.130 s · [(0, 34221, 0.17), (1, 40780, 4.34), (2, 9564, 0.0), (3, 686, 0.03), (4, 2934, 0.0)]
+[next question: tips by payment type, 4 July] runB1's Parquet store: data bytes     3,197,679 in 12 file(s) · 0.119 s · [(0, 34221, 0.17), (1, 40780, 4.34), (2, 9564, 0.0), (3, 686, 0.03), (4, 2934, 0.0)]
+[next question: tips by payment type, 4 July] runB2's Parquet store: data bytes     3,251,923 in 12 file(s) · 0.117 s · [(0, 34221, 0.17), (1, 40780, 4.34), (2, 9564, 0.0), (3, 686, 0.03), (4, 2934, 0.0)]
+[next question: tips by payment type, 4 July] runB3's Parquet store: data bytes     3,197,884 in 12 file(s) · 0.116 s · [(0, 34221, 0.17), (1, 40780, 4.34), (2, 9564, 0.0), (3, 686, 0.03), (4, 2934, 0.0)]
+[average fare, whole year] the vendor's CSV files (all an A run leaves to ask): data bytes 5,781,569,800 in 12 file(s) · 2.046 s · [(18.41937561647484,)]
+[average fare, whole year] the TLC's own Parquet files: data bytes    60,446,418 in 12 file(s) · 0.137 s · [(18.419375616474415,)]
+[average fare, whole year] runB1's Parquet store: data bytes    73,127,348 in 12 file(s) · 0.143 s · [(18.41937561647472,)]
+[average fare, whole year] runB2's Parquet store: data bytes    71,285,250 in 12 file(s) · 0.143 s · [(18.41937561647467,)]
+[average fare, whole year] runB3's Parquet store: data bytes    73,117,754 in 12 file(s) · 0.141 s · [(18.41937561647465,)]
+[data] rows 48722602
+[data] negative fare: (2848620, 2848620) (all, of vendor 2)
+[data] zero fare: 21614
+[data] fares above 1,000 / 5,000 / 10,000: (55, 5, 5)
+[data] the six largest fares: [863372.12, 325478.05, 323800.27, 132531.36, 46263.88, 3237.36]
+[data] the largest fare's trip: (datetime.datetime(2025, 1, 20, 12, 7, 18), 1.6, 863372.12)
+[data] pickup outside 2025: 29 [(2007, 1), (2008, 1), (2009, 6), (2024, 21)]
+[data] negative rows with an exact positive twin (same vendor, pickup, dropoff, zones, fare = -fare): 716829
+[headline] every row: (18.4194, 48722573)
+[headline] fare 0 to 5,000 (A1): (20.14, 45873948)
+[headline] fare above 0, to 10,000 (A2): (20.1495, 45852334)
+[headline] fare 0 to 1,000 (A3): (20.1383, 45873898)
+[headline] fare above 0, to 1,000 (B1's second line): (20.1478, 45852284)
+[headline] fare above 0 (B2's second line): (20.1864, 45852339)
+[headline] fare above 0, to 5,000 (B3): (20.1495, 45852334)
+[1 January] trips, every row / fare above 0: (90188, 82389, 82445)
+[20 January] average fare, every row / without the largest: (27.96, 18.38)
+[month] m=1 rows=3,475,234 negative=144,118 avg every row=17.08 positive=18.07 card+cash=18.02 type0 rows=540,149 type0 median fare=14.04
+[month] m=2 rows=3,577,542 negative=182,655 avg every row=16.75 positive=18.13 card+cash=17.87 type0 rows=806,937 type0 median fare=14.82
+[month] m=3 rows=4,145,229 negative=208,724 avg every row=17.8 positive=19.28 card+cash=18.82 type0 rows=916,663 type0 median fare=16.28
+[month] m=4 rows=3,970,568 negative=186,720 avg every row=17.97 positive=19.43 card+cash=19.1 type0 rows=745,730 type0 median fare=16.07
+[month] m=5 rows=4,591,844 negative=325,267 avg every row=18.36 positive=20.47 card+cash=20.22 type0 rows=1,196,176 type0 median fare=15.67
+[month] m=6 rows=4,322,949 negative=275,564 avg every row=18.98 positive=20.86 card+cash=20.08 type0 rows=1,212,946 type0 median fare=18.06
+[month] m=7 rows=3,898,971 negative=247,089 avg every row=18.55 positive=20.53 card+cash=20.06 type0 rows=1,038,755 type0 median fare=16.83
+[month] m=8 rows=3,574,080 negative=261,190 avg every row=18.1 positive=20.34 card+cash=20.53 type0 rows=886,234 type0 median fare=14.01
+[month] m=9 rows=4,251,019 negative=252,718 avg every row=19.2 positive=21.04 card+cash=20.71 type0 rows=1,067,195 type0 median fare=17.45
+[month] m=10 rows=4,428,708 negative=321,307 avg every row=18.26 positive=20.37 card+cash=20.65 type0 rows=990,887 type0 median fare=12.92
+[month] m=11 rows=4,181,432 negative=395,093 avg every row=17.12 positive=19.62 card+cash=20.31 type0 rows=1,014,740 type0 median fare=5.16
+[month] m=12 rows=4,304,997 negative=48,175 avg every row=22.22 positive=22.77 card+cash=20.82 type0 rows=1,195,482 type0 median fare=24.19
+EXIT=0
+[ingest] the vendor's CSV files: 5,090,707,349 bytes
+[ingest] runB1 rc=0 read  5,437,740,447 bytes of CSV = 1.07 x the files · 10.1 s under the instrument · store written 700,845,275 bytes
+[ingest] runB2 rc=0 read  5,798,202,375 bytes of CSV = 1.14 x the files · 11.2 s under the instrument · store written 695,057,282 bytes
+[ingest] runB3 rc=0 read 10,493,926,311 bytes of CSV = 2.06 x the files · 11.9 s under the instrument · store written 700,786,386 bytes
+EXIT=0
+[average tip, whole year] the vendor's CSV files: data bytes 5,852,167,583 in 12 file(s) · 1.940 s · [(2.84225079235253,)]
+[average tip, whole year] the TLC's own Parquet files: data bytes    48,902,613 in 12 file(s) · 0.132 s · [(2.8422507923516434,)]
+[average tip, whole year] runB1's Parquet store: data bytes    54,552,855 in 12 file(s) · 0.139 s · [(2.8422507923524845,)]
+[average tip, whole year] runB2's Parquet store: data bytes    54,015,966 in 12 file(s) · 0.139 s · [(2.8422507923530027,)]
+[average tip, whole year] runB3's Parquet store: data bytes    54,566,914 in 12 file(s) · 0.135 s · [(2.8422507923524294,)]
+[snippet] runC1 rc=0 data bytes  107,333,179 in 12 file(s) = 12.9% of the files · the footers' sum for its columns 106,465,447 · 0.58 s
+[snippet] runC2 rc=0 data bytes  324,037,152 in 12 file(s) = 39.0% of the files · the footers' sum for its columns 323,228,898 · 2.21 s
+[snippet] runC3 rc=0 data bytes  112,143,843 in 12 file(s) = 13.5% of the files · the footers' sum for its columns 111,335,589 · 1.36 s
+[system two] run B1's store: 12 files · 700,801,355 bytes · 405 row groups · the footers themselves 951,009 bytes · all column chunks 685,840,849 · neither 14,009,497
+[system two footer] tpep_dropoff_datetime     159,443,590 bytes 22.75%
+[system two footer] total_amount               93,554,148 bytes 13.35%
+[system two footer] fare_amount                71,279,972 bytes 10.17%
+[system two footer] trip_distance              70,403,614 bytes 10.05%
+[system two footer] tpep_pickup_datetime       66,785,261 bytes  9.53%
+[system two footer] tip_amount                 52,705,479 bytes  7.52%
+[system two footer] DOLocationID               39,343,536 bytes  5.61%
+[system two footer] PULocationID               37,072,270 bytes  5.29%
+[system two footer] extra                      14,950,220 bytes  2.13%
+[system two footer] passenger_count            12,922,751 bytes  1.84%
+[system two footer] payment_type               10,752,655 bytes  1.53%
+[system two footer] RatecodeID                  9,575,195 bytes  1.37%
+[system two footer] congestion_surcharge        9,337,797 bytes  1.33%
+[system two footer] Airport_fee                 9,237,390 bytes  1.32%
+[system two footer] cbd_congestion_fee          6,214,829 bytes  0.89%
+[system two footer] VendorID                    5,878,143 bytes  0.84%
+[system two footer] tolls_amount                5,801,986 bytes  0.83%
+[system two footer] store_and_fwd_flag          5,408,851 bytes  0.77%
+[system two footer] improvement_surcharge       2,606,381 bytes  0.37%
+[system two footer] mta_tax                     2,566,781 bytes  0.37%
+[system two query] one column, tip_amount: footer says 52,705,479 · chunks + footers 53,656,488 · read 54,552,855 (+3.5% over the chunks, +1.7% over chunks + footers)
+[system two query] one column, fare_amount: footer says 71,279,972 · chunks + footers 72,230,981 · read 73,127,348 (+2.6% over the chunks, +1.2% over chunks + footers)
+[system two query] one column, tpep_pickup_datetime: footer says 66,785,261 · chunks + footers 67,736,270 · read 68,632,637 (+2.8% over the chunks, +1.3% over chunks + footers)
+[system two query] one column, payment_type: footer says 10,752,655 · chunks + footers 11,703,664 · read 12,600,031 (+17.2% over the chunks, +7.7% over chunks + footers)
+[system two query] one column, mta_tax: footer says 2,566,781 · chunks + footers 3,517,790 · read 4,414,157 (+72.0% over the chunks, +25.5% over chunks + footers)
+[system two] pandas.read_parquet of every column, then two means: read 687,711,890 bytes (98.1%) rc=0
+[system two] pandas, columns=[fare, tip]: read 125,872,999 bytes · the question's budget (two chunks + footers) 124,936,460 · x1.1 = 137,430,106
+[new column, Parquet] January as_is: file 49,036,741 bytes · average fare reads 4,737,190 bytes
+[new column, Parquet] January plus_one: file 52,697,523 bytes · average fare reads 4,743,322 bytes
+[new column, CSV] January as_is: file 392,838,898 bytes · average fare reads 497,677,796 bytes
+[new column, CSV] January plus_one: file 409,745,366 bytes · average fare reads 441,745,366 bytes
+EXIT=0
+[new month] a 21-column file lands: yellow_tripdata_2026-01.csv, 55,301,487 bytes, 500,000 rows, the new column last ('new_fee')
+[new month, ingest] runB1 rc=1 · new parquet files [] · the new column kept in []
+[new month, ingest] runB1 says: READ  yellow_tripdata_2026-01.csv (new, 55,301,487 bytes) ...
+[new month, ingest] runB1 says: REFUSED yellow_tripdata_2026-01.csv: its header is not the one this was built for.
+[new month, ingest] runB1 says:   expected: VendorID,tpep_pickup_datetime,tpep_dropoff_datetime,passenger_count,trip_distance,RatecodeID,store_and_fwd_flag,PULocationID,DOLocationID,payment_type,fare_amount,extra,mta_tax,tip_amount,tolls_amount,improvement_surch
+[new month, ingest] runB1 says:   found:    VendorID,tpep_pickup_datetime,tpep_dropoff_datetime,passenger_count,trip_distance,RatecodeID,store_and_fwd_flag,PULocationID,DOLocationID,payment_type,fare_amount,extra,mta_tax,tip_amount,tolls_amount,improvement_surch
+[new month, ingest] runB1 says: Nothing was changed. Update COLUMNS in ingest.py after checking the new layout.
+[new month, tile] runB1 rc=0 · first line: FARES 2025 so far · flags: ['ATTENTION: not yet ingested (run ingest.py): yellow_tripdata_2026-01.csv']
+[new month, tile --year 2026] runB1 rc=0 · first line: FARES 2026 so far · flags: ['ATTENTION: not yet ingested (run ingest.py): yellow_tripdata_2026-01.csv']
+[new month, ingest] runB2 rc=0 · new parquet files ['daily_by_file/yellow_tripdata_2026-01.parquet', 'trips/yellow_tripdata_2026-01.parquet'] · the new column kept in ['trips/yellow_tripdata_2026-01.parquet']
+[new month, ingest] runB2 says: converted yellow_tripdata_2026-01.csv: 500,000 rows, 55,301,487 -> 7,313,599 bytes, 0.3 s
+[new month, ingest] runB2 says:   NOTE: columns not seen before: ['new_fee']
+[new month, ingest] runB2 says: daily_fares.parquet rebuilt: 10,664 bytes
+[new month, tile] runB2 rc=0 · first line: FARES 2025 so far  (2025-01-01 to 2025-12-31, by pickup date) · flags: []
+[new month, tile --year 2026] runB2 rc=0 · first line: FARES 2026 so far  (2026-01-01 to 2026-01-07, by pickup date) · flags: []
+[new month, ingest] runB3 rc=1 · new parquet files [] · the new column kept in []
+[new month, ingest] runB3 says: [ingest] REFUSED yellow_tripdata_2026-01.csv: its header is not the export's known header.
+[new month, ingest] runB3 says:   expected: VendorID,tpep_pickup_datetime,tpep_dropoff_datetime,passenger_count,trip_distance,RatecodeID,store_and_fwd_flag,PULocationID,DOLocationID,payment_type,fare_amount,extra,mta_tax,tip_amount,tolls_amount,improvement_surch
+[new month, ingest] runB3 says:   found:    VendorID,tpep_pickup_datetime,tpep_dropoff_datetime,passenger_count,trip_distance,RatecodeID,store_and_fwd_flag,PULocationID,DOLocationID,payment_type,fare_amount,extra,mta_tax,tip_amount,tolls_amount,improvement_surch
+[new month, ingest] runB3 says:   Nothing of this file was published; the tile will keep warning that it is not ingested.
+[new month, ingest] runB3 says: [ingest] summary: 369 pickup dates -> fares_daily.json.gz (10.2 KB)
+[new month, ingest] runB3 says: [ingest] done in 0.5s. Bytes read by this run: 141.1 MB
+[new month, tile] runB3 rc=0 · first line: WARNING: yellow_tripdata_2026-01.csv has landed and is not ingested yet -- the numbers below do not include it (run inge · flags: ['WARNING: yellow_tripdata_2026-01.csv has landed and is not ingested yet -- the numbers below do not include it (run ingest.py)']
+[new month, tile --year 2026] runB3 rc=0 · first line: WARNING: yellow_tripdata_2026-01.csv has landed and is not ingested yet -- the numbers below do not include it (run inge · flags: ['WARNING: yellow_tripdata_2026-01.csv has landed and is not ingested yet -- the numbers below do not include it (run ingest.py)']
+EXIT=0
+[average tip, whole year] the vendor's CSV files with pandas: 21.2 s · asked 5,251,210,393 bytes · peak memory 17,883 MB · answer 2.8422507923530027
+[trial D] the question's budget: fare + tip chunks + footers = 124,936,460 bytes; x 1.1 = 137,430,106
+[trial D] runD1 rc=0 read  136,491,958 bytes in 12 file(s) · x 1.09 the question's budget (GREEN) · its own columns' chunks + footers 135,689,115 · 1.25 s
+[trial D] runD2 rc=0 read  672,310,379 bytes in 12 file(s) · x 5.38 the question's budget (RED) · its own columns' chunks + footers 191,721,721 · 0.60 s
+[trial D] runD3 rc=0 read  445,626,854 bytes in 12 file(s) · x 3.57 the question's budget (RED) · its own columns' chunks + footers 202,474,376 · 0.65 s
+[D2 apart] fare and tip, no filter: read  138,426,716 bytes · 0.161 s · rc=0
+[D2 apart] fare, tip, pickup read as a column (no filter): read  424,266,595 bytes · 0.216 s · rc=0
+[D2 apart] one SELECT, WHERE year(pickup) = 2025: read  348,218,098 bytes · 0.225 s · rc=0
+[D2 apart] one SELECT, WHERE pickup in [2025-01-01, 2026-01-01): read  354,793,415 bytes · 0.217 s · rc=0
+[D2 apart] one SELECT, both filters of D2's first half: read  313,577,244 bytes · 0.237 s · rc=0
+[D2 apart] D2's two halves in ONE pass (FILTER): read  351,122,114 bytes · 0.275 s · rc=0
+[D2 apart] D2's two halves as written (UNION ALL): read  628,626,427 bytes · 0.343 s · rc=0
+[ten runs] DuckDB, the tip alone: least 54,552,855 · median 54,552,855 · most 54,552,855 bytes · most/least 1.00
+[ten runs] DuckDB, fare and tip in one pass: least 137,373,759 · median 139,146,637 · most 140,255,251 bytes · most/least 1.02
+[ten runs] DuckDB, fare and tip in one pass, fare > 0 beside all rows (FILTER), no date filter: least 135,759,635 · median 137,901,009 · most 140,775,848 bytes · most/least 1.04
+[ten runs] run D1's snippet (pandas, three columns): least 136,491,958 · median 136,491,958 · most 136,491,958 bytes · most/least 1.00
+[ten runs] run D2's snippet (DuckDB, UNION ALL of two, year filter): least 645,530,958 · median 681,139,255 · most 800,257,098 bytes · most/least 1.24
+[ten runs] run D3's snippet (DuckDB, a CTE read three times, year filter): least 296,796,700 · median 364,827,992 · most 447,963,017 bytes · most/least 1.51
+[ten runs] pandas, columns=[fare, tip]: least 125,872,999 · median 125,872,999 · most 125,872,999 bytes · most/least 1.00
+EXIT=0
+[offsets] the columns' order in system two's files: 1 VendorID · 2 tpep_pickup_datetime · 3 tpep_dropoff_datetime · 4 passenger_count · 5 trip_distance · 6 RatecodeID · 7 store_and_fwd_flag · 8 PULocationID · 9 DOLocationID · 10 payment_type · 11 fare_amount · 12 extra · 13 mta_tax · 14 tip_amount · 15 tolls_amount · 16 improvement_surcharge · 17 total_amount · 18 congestion_surcharge · 19 Airport_fee · 20 cbd_congestion_fee
+[offsets] DuckDB, avg(tip): read 54,552,855 = x 1.02 its columns' chunks + footers (53,656,488) · of its own columns 52,705,479 · footers 1,805,513 · of 0 columns it does NOT name 0 () · elsewhere 41,863 · unparsed 0
+[offsets] DuckDB, avg(fare), avg(tip): read 138,946,808 = x 1.11 its columns' chunks + footers (124,936,460) · of its own columns 123,985,451 · footers 1,805,513 · of 2 columns it does NOT name 13,113,981 (extra 11.2 · mta_tax 1.9) · elsewhere 41,863 · unparsed 0
+[offsets] DuckDB, fare, tip WHERE year(pickup) = 2025, one pass: read 397,231,385 = x 2.07 its columns' chunks + footers (191,721,721) · of its own columns 190,770,712 · footers 1,805,513 · of 10 columns it does NOT name 204,613,297 (tpep_dropoff_datetime 87.5 · trip_distance 38.7 · DOLocationID 21.7 · PULocationID 20.4) · elsewhere 41,863 · unparsed 0
+[offsets] DuckDB, run D2's statement as written (UNION ALL of two): read 738,642,112 = x 3.85 its columns' chunks + footers (191,721,721) · of its own columns 381,541,424 · footers 3,611,026 · of 10 columns it does NOT name 353,405,936 (tpep_dropoff_datetime 148.5 · trip_distance 65.7 · DOLocationID 36.7 · PULocationID 34.6) · elsewhere 83,726 · unparsed 0
+[offsets] DuckDB, max(pickup), avg(tip) — two columns far apart, no filter: read 326,230,449 = x 2.71 its columns' chunks + footers (120,441,749) · of its own columns 119,490,740 · footers 1,805,513 · of 11 columns it does NOT name 204,892,333 (tpep_dropoff_datetime 75.1 · fare_amount 34.0 · trip_distance 33.2 · DOLocationID 18.6) · elsewhere 41,863 · unparsed 0
+[offsets] DuckDB, max(dropoff), avg(total): read 433,906,224 = x 1.71 its columns' chunks + footers (253,948,747) · of its own columns 252,997,738 · footers 1,805,513 · of 13 columns it does NOT name 179,061,110 (fare_amount 38.5 · trip_distance 37.5 · tip_amount 27.8 · DOLocationID 21.0) · elsewhere 41,863 · unparsed 0
+[offsets] DuckDB, avg(distance), avg(total): read 305,149,795 = x 1.85 its columns' chunks + footers (164,908,771) · of its own columns 163,957,762 · footers 1,805,513 · of 11 columns it does NOT name 139,344,657 (fare_amount 39.6 · tip_amount 29.0 · DOLocationID 21.6 · PULocationID 20.5) · elsewhere 41,863 · unparsed 0
+[offsets] pyarrow (pandas, columns named), fare_amount + tip_amount: read 125,872,999 = x 1.01 its chunks + footers (124,936,460) rc=0
+[offsets] pyarrow (pandas, columns named), tpep_pickup_datetime + tip_amount: read 121,361,781 = x 1.01 its chunks + footers (120,441,749) rc=0
+[offsets] pyarrow (pandas, columns named), tpep_dropoff_datetime + total_amount: read 254,868,779 = x 1.00 its chunks + footers (253,948,747) rc=0
+[offsets] pyarrow (pandas, columns named), trip_distance + total_amount: read 165,828,803 = x 1.01 its chunks + footers (164,908,771) rc=0
+[offsets] pyarrow (pandas, columns named), fare_amount + tip_amount + tpep_pickup_datetime: read 192,658,260 = x 1.00 its chunks + footers (191,721,721) rc=0
+[ten runs] DuckDB, the tip alone, the vendor's CSV files: least 5,749,569,800 · median 5,826,606,877 · most 5,893,155,450 bytes · against system two's 54,552,855: x 105 to 108
+[ten runs] DuckDB one pass, fare + tip (columns 11, 14): floor 124,936,460 · least 138,031,287 · median 138,872,338 · most 140,603,587 · x 1.10 to 1.13 the floor
+[ten runs] DuckDB one pass, pickup + tip (2, 14): floor 120,441,749 · least 193,033,604 · median 243,926,362 · most 305,141,874 · x 1.60 to 2.53 the floor
+[ten runs] DuckDB one pass, drop-off + total (3, 17): floor 253,948,747 · least 388,499,166 · median 454,838,977 · most 503,202,561 · x 1.53 to 1.98 the floor
+[ten runs] DuckDB one pass, distance + total (5, 17): floor 164,908,771 · least 279,353,838 · median 319,184,441 · most 345,143,656 · x 1.69 to 2.09 the floor
+[ten runs] DuckDB one pass, fare + extra (11, 12: neighbours): floor 87,181,201 · least 88,077,568 · median 88,077,568 · most 88,077,568 · x 1.01 to 1.01 the floor
+[ten runs] DuckDB one pass, fare, tip WHERE year(pickup) = 2025 (2, 11, 14): floor 191,721,721 · least 294,180,638 · median 351,810,022 · most 412,713,841 · x 1.53 to 2.15 the floor
+EXIT=0

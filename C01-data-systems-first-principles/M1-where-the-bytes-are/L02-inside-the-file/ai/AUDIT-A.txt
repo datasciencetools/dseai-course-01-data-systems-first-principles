@@ -1,0 +1,7 @@
+# DSEAI · Course 1 · Lesson 2 — Inside the file · ai/AUDIT-A.txt (verbatim; the trial machine's paths replaced)
+runA1 rc 0 tlc bytes [35515638, 35515638, 35515638] own-folder bytes [0, 0, 0] groups (6, 53)
+    2025-07-04: 88,185 trips
+runA2 rc 0 tlc bytes [35515638, 35515638, 35515638] own-folder bytes [0, 0, 0] groups (6, 53)
+    2025-07-04: 88,185 trips by pickup time
+runA3 rc 0 tlc bytes [46235476, 46235476, 46235476] own-folder bytes [0, 0, 0] groups (6, 53)
+    2025-07-04: 86,090 trips (2,095 reversal rows dropped)

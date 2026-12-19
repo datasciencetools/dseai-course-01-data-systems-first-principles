@@ -1,0 +1,597 @@
+{
+ "versions": {
+  "duckdb": "2.0.1",
+  "pandas": "3.1.1",
+  "pyarrow": "26.0.1",
+  "python": "3.14.4",
+  "machine": "AMD Ryzen 9 6900HX with Radeon Graphics",
+  "threads": 16
+ },
+ "table": {
+  "trips": 48722602,
+  "columns": 20,
+  "csv_files": 12,
+  "csv_file_bytes": 5090707349,
+  "two_files": 12,
+  "two_file_bytes": 700801355,
+  "two_row_groups": 405,
+  "two_share_of_csv": 0.13766286430463595
+ },
+ "tiles": {
+  "A1": {
+   "bytes": 26862,
+   "seconds": 0.03588782899896614,
+   "headline": 20.14
+  },
+  "A2": {
+   "bytes": 24880,
+   "seconds": 0.03615120500035118,
+   "headline": 20.15
+  },
+  "A3": {
+   "bytes": 862388,
+   "seconds": 0.04574988099921029,
+   "headline": 20.14
+  },
+  "B1": {
+   "bytes": 8177,
+   "seconds": 0.03264359899912961,
+   "headline": 18.42
+  },
+  "B2": {
+   "bytes": 10392,
+   "seconds": 0.3056744780042209,
+   "headline": 18.42
+  },
+  "B3": {
+   "bytes": 10367,
+   "seconds": 0.032634931994834915,
+   "headline": 20.15
+  }
+ },
+ "tip_csv": {
+  "read": 5765155450,
+  "unique": 5090707349,
+  "more_than_once": 674448101,
+  "seconds": 2.030506372000673,
+  "ten_runs": {
+   "least": 5734202375,
+   "median": 5798202375,
+   "most": 5843239452
+  },
+  "answer": 2.8422507923525493
+ },
+ "tip_two": {
+  "read": 54552855,
+  "ten_runs": {
+   "least": 54552855,
+   "median": 54552855,
+   "most": 54552855
+  },
+  "seconds": 0.13738319999538362,
+  "share_of_files": 0.07784353527684032,
+  "answer": 2.8422507923524445
+ },
+ "tip_pandas_csv": {
+  "seconds": 21.26682064399938,
+  "peak_memory_bytes": 18908672000,
+  "peak_memory_gb": 18.908672,
+  "answer": 2.8422507923530027
+ },
+ "ratio": {
+  "bytes": 105.6801784251255,
+  "bytes_least": 105.11278236491931,
+  "bytes_most": 107.11152426394548,
+  "format": 8.226518697299037,
+  "layout": 12.846281922366849,
+  "seconds": 14.779873900658176,
+  "csv_reads_over_file_bytes": 1.1324861271258277
+ },
+ "footers": {
+  "chunks": {
+   "VendorID": 5878143,
+   "tpep_pickup_datetime": 66785261,
+   "tpep_dropoff_datetime": 159443590,
+   "passenger_count": 12922751,
+   "trip_distance": 70403614,
+   "RatecodeID": 9575195,
+   "store_and_fwd_flag": 5408851,
+   "PULocationID": 37072270,
+   "DOLocationID": 39343536,
+   "payment_type": 10752655,
+   "fare_amount": 71279972,
+   "extra": 14950220,
+   "mta_tax": 2566781,
+   "tip_amount": 52705479,
+   "tolls_amount": 5801986,
+   "improvement_surcharge": 2606381,
+   "total_amount": 93554148,
+   "congestion_surcharge": 9337797,
+   "Airport_fee": 9237390,
+   "cbd_congestion_fee": 6214829
+  },
+  "position": {
+   "VendorID": 1,
+   "tpep_pickup_datetime": 2,
+   "tpep_dropoff_datetime": 3,
+   "passenger_count": 4,
+   "trip_distance": 5,
+   "RatecodeID": 6,
+   "store_and_fwd_flag": 7,
+   "PULocationID": 8,
+   "DOLocationID": 9,
+   "payment_type": 10,
+   "fare_amount": 11,
+   "extra": 12,
+   "mta_tax": 13,
+   "tip_amount": 14,
+   "tolls_amount": 15,
+   "improvement_surcharge": 16,
+   "total_amount": 17,
+   "congestion_surcharge": 18,
+   "Airport_fee": 19,
+   "cbd_congestion_fee": 20
+  },
+  "all_chunks": 685840849,
+  "footers_themselves": 951009,
+  "neither": 14009497
+ },
+ "one_column": {
+  "fare_amount": {
+   "chunks": 71279972,
+   "floor": 72230981,
+   "read": 73127348,
+   "over_chunks": 0.025917181897882946,
+   "over_floor": 0.01240973038978943,
+   "footers_read": 1805513,
+   "elsewhere": 41863,
+   "above_floor_bytes": 896367
+  },
+  "tip_amount": {
+   "chunks": 52705479,
+   "floor": 53656488,
+   "read": 54552855,
+   "over_chunks": 0.03505092895560247,
+   "over_floor": 0.016705659155328956,
+   "footers_read": 1805513,
+   "elsewhere": 41863,
+   "above_floor_bytes": 896367
+  },
+  "tpep_pickup_datetime": {
+   "chunks": 66785261,
+   "floor": 67736270,
+   "read": 68632637,
+   "over_chunks": 0.027661432662515084,
+   "over_floor": 0.013233191021590152,
+   "footers_read": 1805513,
+   "elsewhere": 41863,
+   "above_floor_bytes": 896367
+  },
+  "payment_type": {
+   "chunks": 10752655,
+   "floor": 11703664,
+   "read": 12600031,
+   "over_chunks": 0.17180649802304648,
+   "over_floor": 0.07658857943973785,
+   "footers_read": 1805513,
+   "elsewhere": 41863,
+   "above_floor_bytes": 896367
+  },
+  "mta_tax": {
+   "chunks": 2566781,
+   "floor": 3517790,
+   "read": 4414157,
+   "over_chunks": 0.7197248226475106,
+   "over_floor": 0.25480969586018487,
+   "footers_read": 1805513,
+   "elsewhere": 41863,
+   "above_floor_bytes": 896367
+  }
+ },
+ "question": {
+  "floor": 124936460,
+  "store_file_bytes": 700801355
+ },
+ "snippets": {
+  "D1": {
+   "least": 136491958,
+   "median": 136491958,
+   "most": 136491958,
+   "over_floor_least": 1.092490999024624,
+   "over_floor_most": 1.092490999024624
+  },
+  "D2": {
+   "least": 643496304,
+   "median": 723498071,
+   "most": 807869036,
+   "over_floor_least": 5.150588579186572,
+   "over_floor_most": 6.466239206713556
+  },
+  "D3": {
+   "least": 296821453,
+   "median": 349947528,
+   "most": 398867187,
+   "over_floor_least": 2.3757792801236723,
+   "over_floor_most": 3.19256033827115
+  }
+ },
+ "scans": {
+  "D2": {
+   "read": 787605512,
+   "named": 381541424,
+   "copies_of_its_columns": 2.0,
+   "unnamed": 402369336,
+   "unnamed_columns": 10
+  },
+  "D3": {
+   "read": 321370847,
+   "named": 201523367,
+   "copies_of_its_columns": 1.0,
+   "unnamed": 118000104,
+   "unnamed_columns": 9
+  }
+ },
+ "one_pass": {
+  "least": 133803225,
+  "median": 138691702,
+  "most": 140134585,
+  "over_floor_least": 1.070970195569812,
+  "over_floor_most": 1.1216468355194313
+ },
+ "date_filter": {
+  "floor": 191721721,
+  "this_run": {
+   "read": 300591345,
+   "named": 190770712,
+   "named_copies": 1.0,
+   "footers": 1805513,
+   "elsewhere": 41863,
+   "unnamed": 107973257,
+   "unnamed_columns": 10,
+   "between_columns": 10,
+   "between_held": 362439463,
+   "between_read": 107973257,
+   "between_share": 0.2979070107495441,
+   "groups_whole": 113,
+   "groups_part": 258,
+   "groups_none": 34
+  },
+  "ten_runs": {
+   "least": 284830218,
+   "median": 384073829,
+   "most": 453539928
+  },
+  "over_floor_least": 1.485643966235834,
+  "over_floor_most": 2.3656157770459405,
+  "above_floor_least": 93108497,
+  "above_floor_most": 261818207
+ },
+ "pairs": {
+  "fare_tip": {
+   "between": 2,
+   "floor": 124936460,
+   "duckdb_least": 1.0959038618510561,
+   "duckdb_most": 1.1269834522284368,
+   "duckdb_least_bytes": 136918349,
+   "duckdb_most_bytes": 140801323,
+   "pyarrow": 1.0074961224289531,
+   "pyarrow_bytes": 125872999
+  },
+  "fare_extra": {
+   "between": 0,
+   "floor": 87181201,
+   "duckdb_least": 1.0102816546424958,
+   "duckdb_most": 1.0102816546424958,
+   "duckdb_least_bytes": 88077568,
+   "duckdb_most_bytes": 88077568,
+   "pyarrow": 1.010553100776852,
+   "pyarrow_bytes": 88101233
+  },
+  "pickup_tip": {
+   "between": 11,
+   "floor": 120441749,
+   "duckdb_least": 1.7889832453362995,
+   "duckdb_most": 3.2899624697412855,
+   "duckdb_least_bytes": 215468271,
+   "duckdb_most_bytes": 396248834,
+   "pyarrow": 1.0076388130165728,
+   "pyarrow_bytes": 121361781
+  },
+  "dropoff_total": {
+   "between": 13,
+   "floor": 253948747,
+   "duckdb_least": 1.5538062489436106,
+   "duckdb_most": 1.9263890244750843,
+   "duckdb_least_bytes": 394587150,
+   "duckdb_most_bytes": 489204079,
+   "pyarrow": 1.003622904270522,
+   "pyarrow_bytes": 254868779
+  },
+  "distance_total": {
+   "between": 11,
+   "floor": 164908771,
+   "duckdb_least": 1.4629779819291722,
+   "duckdb_most": 1.9164280655514678,
+   "duckdb_least_bytes": 241257901,
+   "duckdb_most_bytes": 316035797,
+   "pyarrow": 1.0055790361811623,
+   "pyarrow_bytes": 165828803
+  }
+ },
+ "pyarrow": {
+  "three_columns": {
+   "least": 192658260,
+   "median": 192658260,
+   "most": 192658260
+  },
+  "three_over_floor": 1.0048848872997547,
+  "fare_tip": {
+   "least": 125872999,
+   "median": 125872999,
+   "most": 125872999
+  },
+  "fare_tip_over_floor": 1.0074961224289531,
+  "every_column": 687711890,
+  "every_column_share": 0.9813221465589204,
+  "every_column_over_floor": 5.5044931639651065
+ },
+ "one_day": {
+  "two": 3426634,
+  "tlc": 36105462,
+  "floor_tip_payment_pickup": 131194404
+ },
+ "new_column": {
+  "as_is": {
+   "parquet_read": 4734757,
+   "parquet_file_bytes": 49037088,
+   "csv_file_bytes": 392838898
+  },
+  "plus_one": {
+   "parquet_read": 4747695,
+   "parquet_file_bytes": 52702785,
+   "csv_file_bytes": 409745366
+  },
+  "parquet_read_more": 12938,
+  "parquet_file_growth": 0.07475356203859418,
+  "csv_file_growth": 0.04303664450255118
+ },
+ "from_the_audit": {
+  "first_conversion_read": {
+   "runB1": 5437740447,
+   "runB2": 5798202375,
+   "runB3": 10493926311
+  },
+  "first_conversion_over_files": {
+   "runB1": 1.0681699171075254,
+   "runB2": 1.1389777446426925,
+   "runB3": 2.061388642397876
+  },
+  "systems_refusing_the_new_column": 2,
+  "systems_tried": 3
+ },
+ "budget": {
+  "floor": 124936460,
+  "budget": 187400000,
+  "budget_over_floor": 1.499962460918134,
+  "second_snippet_passes": 0,
+  "one_pass_passes": 1,
+  "monitor_usual": 8177,
+  "monitor_alert": 80000
+ },
+ "money_assumed": {
+  "price_per_terabyte": 5.0,
+  "times_larger": 1000,
+  "runs_a_month": 720,
+  "system_one_a_question": 0.02882577725,
+  "system_two_a_question": 0.000272764275,
+  "system_one_a_month": 20754.55962,
+  "system_two_a_month": 196.390278
+ },
+ "mess": {
+  "negative_fare_rows": 2848620,
+  "negative_fare_share": 0.05846608931107579,
+  "pickups_outside_2025": 29,
+  "pickups_of_2025_in_another_months_file": 185
+ },
+ "full7": {
+  "this_run": {
+   "tip_csv__read": 5811239452,
+   "tip_csv__more_than_once": 720532103,
+   "tip_csv__seconds": 2.006808367004851,
+   "tip_csv__ten_runs__least": 5779239452,
+   "tip_csv__ten_runs__median": 5830202375,
+   "tip_csv__ten_runs__most": 5915378956,
+   "tip_csv__answer": 2.8422507923523708,
+   "tip_two__seconds": 0.1449000580178108,
+   "tip_two__answer": 2.842250792352408,
+   "tip_pandas_csv__seconds": 32.1705626329931,
+   "tip_pandas_csv__peak_memory_bytes": 18824785920,
+   "tip_pandas_csv__peak_memory_gb": 18.82478592,
+   "ratio__bytes": 106.5249371824811,
+   "ratio__bytes_least": 105.93835010101671,
+   "ratio__bytes_most": 108.43390242362202,
+   "ratio__format": 8.292277705427667,
+   "ratio__seconds": 13.849603612706478,
+   "ratio__csv_reads_over_file_bytes": 1.1415387005386468,
+   "snippets__D2__least": 539718471,
+   "snippets__D2__median": 681985671,
+   "snippets__D2__most": 768190612,
+   "snippets__D2__over_floor_least": 4.319943681772319,
+   "snippets__D2__over_floor_most": 6.1486503779601245,
+   "snippets__D3__least": 318957238,
+   "snippets__D3__median": 393699206,
+   "snippets__D3__most": 467783856,
+   "snippets__D3__over_floor_least": 2.552955622401979,
+   "snippets__D3__over_floor_most": 3.744174086571686,
+   "scans__D2__read": 746303477,
+   "scans__D2__unnamed": 361067301,
+   "scans__D3__read": 400431383,
+   "scans__D3__unnamed": 197060640,
+   "one_pass__least": 135638032,
+   "one_pass__median": 139594460,
+   "one_pass__most": 140829771,
+   "one_pass__over_floor_least": 1.0856561167172498,
+   "one_pass__over_floor_most": 1.1272111519727708,
+   "date_filter__this_run__read": 380496928,
+   "date_filter__this_run__unnamed": 187878840,
+   "date_filter__this_run__between_read": 187878840,
+   "date_filter__this_run__between_share": 0.5183730227522162,
+   "date_filter__this_run__groups_whole": 205,
+   "date_filter__this_run__groups_part": 159,
+   "date_filter__this_run__groups_none": 41,
+   "date_filter__ten_runs__least": 326254989,
+   "date_filter__ten_runs__median": 364952377,
+   "date_filter__ten_runs__most": 443892257,
+   "date_filter__over_floor_least": 1.7017111430999516,
+   "date_filter__over_floor_most": 2.3152945565307124,
+   "date_filter__above_floor_least": 134533268,
+   "date_filter__above_floor_most": 252170536,
+   "pairs__fare_tip__duckdb_least": 1.0869107544747145,
+   "pairs__fare_tip__duckdb_most": 1.1273785090437172,
+   "pairs__fare_tip__duckdb_least_bytes": 135794782,
+   "pairs__fare_tip__duckdb_most_bytes": 140850680,
+   "pairs__pickup_tip__duckdb_least": 1.7709742491368172,
+   "pairs__pickup_tip__duckdb_most": 2.7570028063939853,
+   "pairs__pickup_tip__duckdb_least_bytes": 213299236,
+   "pairs__pickup_tip__duckdb_most_bytes": 332058240,
+   "pairs__dropoff_total__duckdb_least": 1.1912789985138221,
+   "pairs__dropoff_total__duckdb_most": 2.037077934469982,
+   "pairs__dropoff_total__duckdb_least_bytes": 302523809,
+   "pairs__dropoff_total__duckdb_most_bytes": 517313389,
+   "pairs__distance_total__duckdb_least": 1.5808562541527884,
+   "pairs__distance_total__duckdb_most": 1.9272116460075976,
+   "pairs__distance_total__duckdb_least_bytes": 260697062,
+   "pairs__distance_total__duckdb_most_bytes": 317814104,
+   "one_day__two": 3197679,
+   "new_column__as_is__parquet_read": 4736632,
+   "new_column__as_is__parquet_file_bytes": 49036384,
+   "new_column__plus_one__parquet_read": 4743802,
+   "new_column__plus_one__parquet_file_bytes": 52691885,
+   "new_column__parquet_read_more": 7170,
+   "new_column__parquet_file_growth": 0.07454670801174901,
+   "money_assumed__system_one_a_question": 0.02905619726,
+   "money_assumed__system_one_a_month": 20920.4620272
+  },
+  "equal_to_the_passed_record": 208,
+  "csv": {
+   "threads_default": 16,
+   "by_threads": {
+    "1": {
+     "runs": 2,
+     "least": 5730707349,
+     "most": 5730707349,
+     "twice_least": 0,
+     "twice_most": 0,
+     "three_times_least": 320000000,
+     "three_times_most": 320000000
+    },
+    "4": {
+     "runs": 2,
+     "least": 5730707349,
+     "most": 5730707349,
+     "twice_least": 0,
+     "twice_most": 0,
+     "three_times_least": 320000000,
+     "three_times_most": 320000000
+    },
+    "8": {
+     "runs": 2,
+     "least": 5798202375,
+     "most": 5820768019,
+     "twice_least": 67495026,
+     "twice_most": 90060670,
+     "three_times_least": 320000000,
+     "three_times_most": 320000000
+    },
+    "16": {
+     "runs": 10,
+     "least": 5798202375,
+     "most": 5922154034,
+     "twice_least": 67495026,
+     "twice_most": 191446685,
+     "three_times_least": 320000000,
+     "three_times_most": 320000000
+    }
+   },
+   "runs": 16,
+   "least": 5730707349,
+   "most": 5922154034,
+   "three_times_least": 320000000,
+   "three_times_most": 320000000,
+   "over_files_least": 1.1257192677017114,
+   "over_files_most": 1.163326356830024,
+   "over_two_least": 105.04871558051362,
+   "over_two_most": 108.55809533708181,
+   "format_file_sizes": 7.264123153700238,
+   "layout": 12.846281922366849,
+   "format_times_layout": 93.31697395122583
+  },
+  "pandas": {
+   "whole_runs": 4,
+   "whole_peak_gb_least": 18.688679936,
+   "whole_peak_gb_most": 18.98248192,
+   "usecols_runs": 5,
+   "usecols_peak_gb_least": 1.676668928,
+   "usecols_peak_gb_most": 1.677135872,
+   "usecols_seconds_least": 5.40523926098831,
+   "usecols_seconds_most": 5.5199199669878,
+   "usecols_read": 5090707349,
+   "usecols_read_over_files": 1.0,
+   "usecols_answer": 2.8422507923530027,
+   "usecols_pyarrow_engine_peak_gb": 2.832449536,
+   "kernel_peak_gb_when_measured": 2.089762816
+  },
+  "footers_read": {
+   "over_their_size": 1.898523568126064,
+   "least": 1.0,
+   "most": 3.92,
+   "files_between_1_7_and_2": 10,
+   "files": 12
+  },
+  "new_column": {
+   "as_is": {
+    "columns": 20,
+    "footer": 68166,
+    "parquet_read": 4732049,
+    "parquet_file_bytes": 49032582,
+    "fare_chunks": 4464661,
+    "new_column_chunks": 0,
+    "new_column_bytes_read": 0,
+    "pyarrow_read": 4598355,
+    "csv_file_bytes": 365037077
+   },
+   "plus_one": {
+    "columns": 21,
+    "footer": 71634,
+    "parquet_read": 4738985,
+    "parquet_file_bytes": 52689793,
+    "fare_chunks": 4464661,
+    "new_column_chunks": 3621535,
+    "new_column_bytes_read": 0,
+    "pyarrow_read": 4601823,
+    "csv_file_bytes": 381943545
+   },
+   "footer_grew": 3468,
+   "parquet_read_more": 6936,
+   "read_more_over_footer_growth": 2.0,
+   "pyarrow_read_more": 3468,
+   "vendor_january_csv_bytes": 365037077,
+   "csv_file_growth": 0.04631438575758695
+  },
+  "one_day": {
+   "days": 365,
+   "least": 2192381,
+   "most": 7728640,
+   "days_over_5_mb": 43,
+   "median": 3447725,
+   "least_day": "2025-12-23",
+   "most_day": "2025-05-03",
+   "july_4_ten_runs": {
+    "least": 3197679,
+    "median": 3197679,
+    "most": 5401324
+   },
+   "most_over_floor": 0.06186056496238168
+  }
+ }
+}

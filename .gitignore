@@ -1,0 +1,24 @@
+# DSEAI · the course repository's ignore list
+# data: never committed (downloaded from the city by data/get_data.py)
+data/tlc/
+# what the notebooks build and write (a lesson notebook's own *_check.py beside it: one line each; lessons 7, 13, 15
+# and 16 write theirs into work/)
+work/
+my_system/
+figures.json
+footer_check.py
+plan_check.py
+order_check.py
+prune_check.py
+files_check.py
+join_check.py
+estimate_check.py
+*.executed.ipynb
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+# environments
+.venv/
+.venv-*/
+# the build's own notes (local)
+BUILD-NOTES.md

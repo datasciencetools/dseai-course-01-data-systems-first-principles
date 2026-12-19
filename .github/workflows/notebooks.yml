@@ -1,0 +1,40 @@
+# DSEAI · CI: every notebook runs whole on the sample data; every lab's tests PASS on its solution and FAIL on its
+# starting lab — on every push, every pull request, and every Monday (so no link in a video goes stale).
+name: notebooks
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    # 16 lessons, one after another. On our machine the 16 checks summed to about 1 h 45 min run BESIDE other work,
+    # 35 min of it lesson 6's: its notebook waits for a quiet machine and times a disturbed set again. Run alone, lesson
+    # 6's notebook took about 6.5 min, with this job's DSEAI_DUCKDB_MEMORY and without. A runner has not been timed and
+    # is smaller than our machine: 90 minutes was judged too short, 300 leaves room
+    timeout-minutes: 300
+    env:
+      DSEAI_MODE: sample
+      DSEAI_DUCKDB_MEMORY: 4GB
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+      - name: strace (the byte counter)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq strace
+      - name: packages (pinned)
+        run: pip install -r requirements.txt
+      - name: the downloader's and the instruments' own tests (offline, about five minutes)
+        run: python -m pytest -q -p no:cacheprovider tools/test_get_data.py tools/test_instrument.py
+      # July 2025 is the sample of the lessons on 2025. A lesson with a sample of its own (data/DATA.md: five-years,
+      # 258 MB more, for lessons 5, 10, 12 and 15; summer-2021, 131 MB, for 8 and 14) downloads it from the city inside its notebook's
+      # first code cell, on every run of this job: no line is needed here, and none of it is cached.
+      - name: data (July 2025, from the TLC's site, SHA-256 checked)
+        run: python data/get_data.py --sample --csv
+      - name: every notebook, every lab both ways
+        # --clean: a lesson's work/ folders go once it has passed (the runner's disk holds one lesson's at a time)
+        run: python tools/check_repo.py --clean

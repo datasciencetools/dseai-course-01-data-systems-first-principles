@@ -1,0 +1,10 @@
+# DSEAI · Course 1 · Lesson 2 — Inside the file · AI trial run B1 · written by the agent, verbatim (only its machine's paths replaced: /data/tlc/, /work/trial)
+                     trips  avg_tip
+payment_type                       
+0 flex fare/unknown  34221     0.17
+1 credit card        40780     4.34
+2 cash                9564     0.00
+3 no charge            686     0.03
+4 dispute             2934     0.00
+88,185 trips picked up on 2025-07-04; bytes read: 29,915,677 (29.9 MB)
+1.28 s, 222364 KB peak
