@@ -1,11 +1,11 @@
-# DSEAI — Data Science, Engineering and AI
+# Data Systems: First Principles — Course 1 of DSEAI (Data Science & Engineering with AI)
 
 **Data science and data engineering as they are done WITH AI:** the agent scaffolds, you are the architect and the
 quality gatekeeper. Every lesson opens on a real failure, directs an AI agent at a real ticket, audits what it really
 produced (never staged), hardens the system, and ends on a lab with planted defects. Every number in a video comes
 from a notebook in this repository that you can run yourself.
 
-- **Videos:** the YouTube channel [@datascience.engineering](https://www.youtube.com/@datascience.engineering)
+- **Videos:** the YouTube channel [Data Science & Engineering with AI](https://www.youtube.com/@datascience.engineering) (@datascience.engineering)
 - **Site:** [dseai.com](https://dseai.com)
 - **Start here:** [START-HERE.md](START-HERE.md) — download the files (`.ipynb` and `.py`) and run them on the platform of your choice
 
@@ -30,34 +30,22 @@ Every notebook names itself (file name, first cell, metadata), so a copy found o
 it belongs to. Each published lesson has a git tag (`c01-l01-v1`); a video's description links to the lesson AT its
 tag, so the link always shows what the video showed.
 
-## The program
+## The course: Data Systems — First Principles
 
-A shared core of four courses, three tracks of four, and a capstone. Filmed in order: the core first.
+Every query has a cost you can predict before you run it: the bytes it must read, the rows it must move, the memory it
+must hold. In 16 lessons you learn where that cost comes from (how the data is laid out and how the engine plans), so
+a slow or expensive query becomes something you diagnose, not something you wait for. In every lesson, AI agents do the
+work first, and we audit it: what they got right, what they assumed, and what they missed.
 
-| # | Course | Status |
-| --- | --- | --- |
-| **Core** | | |
-| 1 | [Data Systems First Principles](C01-data-systems-first-principles/) | **in production** — lessons 1 and 2 published here |
-| 2 | Data Modeling and Analytics Engineering | planned |
-| 3 | Statistical Thinking and Experimentation | planned |
-| 4 | Engineering with AI Agents | planned |
-| **Track A — Data Engineering** | | |
-| 5 | Ingestion and Orchestration | planned |
-| 6 | Streaming and Real-Time Systems | planned |
-| 7 | Data Quality, Observability and Reliability | planned |
-| 8 | Lakehouse Performance and Cost | planned |
-| **Track B — Data Science and ML** | | |
-| 9 | Feature Engineering and Leakage | planned |
-| 10 | Model Evaluation and Validation | planned |
-| 11 | ML Systems in Production | planned |
-| 12 | Causal Inference and Decision Science | planned |
-| **Track C — Production AI** | | |
-| 13 | Unstructured to Structured Extraction | planned |
-| 14 | Retrieval: Embeddings, Vector and Hybrid Search | planned |
-| 15 | RAG Systems and LLM Evaluation | planned |
-| 16 | Agentic Data Workflows | planned |
-| **Capstone** | | |
-| 17 | Production System Capstone | planned |
+| Module | Lessons |
+| --- | --- |
+| 1 · Where the bytes are | 1 to 4 |
+| 2 · Partitions and files | 5 to 8 |
+| 3 · What the planner does with your SQL | 9 to 12 |
+| 4 · From bytes to money | 13 to 16 |
+
+**Published here: lessons 1 and 2.** Each lesson's notebook, lab and solution appear here when its video is
+public on the channel. The full list, lesson by lesson: [the course map](C01-data-systems-first-principles/).
 
 ## The data
 
