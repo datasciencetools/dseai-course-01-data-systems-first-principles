@@ -1,0 +1,36 @@
+# DSEAI · Course 1 · Lesson 4 — Sort order is a decision · AI trial run A1 · written by the agent, verbatim (only its machine's paths replaced: /data/tlc/, /work/trial)
+dashboard: same answer as the original on all 366 days
+
+=== dashboard (new table) ===
+              trips   avg_tip
+payment_type                 
+0             34221  0.173671
+1             40780  4.342974
+2              9564  0.001398
+3               686  0.028571
+4              2934  0.000000
+same answer on the original table: yes
+  original:     3 of   397 row groups,     3.5 MB read,   0.03 s
+  new     :     6 of   272 row groups,     1.4 MB read,   0.02 s
+
+=== airport (new table) ===
+          trips  avg_total
+month                     
+2024-12       2  50.225000
+2025-01  146138  72.351407
+2025-02  125460  71.905547
+2025-03  161905  72.998920
+2025-04  160281  72.484154
+2025-05  194520  73.782589
+2025-06  187466  73.383137
+2025-07  186032  69.853818
+2025-08  189211  68.634122
+2025-09  188038  73.550457
+2025-10  192928  73.787541
+2025-11  165987  74.344054
+2025-12  164487  74.517492
+same answer on the original table: yes
+  original:   397 of   397 row groups,   372.8 MB read,   0.50 s
+  new     :   366 of  3439 row groups,    55.6 MB read,   0.19 s
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.00
+	Maximum resident set size (kbytes): 1523808

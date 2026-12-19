@@ -44,7 +44,7 @@ work first, and we audit it: what they got right, what they assumed, and what th
 | 3 · What the planner does with your SQL | 9 to 12 |
 | 4 · From bytes to money | 13 to 16 |
 
-**Published here: lessons 1 and 2.** Each lesson's notebook, lab and solution appear here when its video is
+**Published here: module 1 (lessons 1 to 4).** Each lesson's notebook, lab and solution appear here when its video is
 public on the channel. The full list, lesson by lesson: [the course map](C01-data-systems-first-principles/).
 
 ## The data

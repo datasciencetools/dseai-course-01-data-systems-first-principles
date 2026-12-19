@@ -1,0 +1,963 @@
+{
+ "typical": {
+  "one day, 3 columns": {
+   "sql": "SELECT count(*), round(sum(total_amount), 2), round(avg(trip_distance), 6) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+   "legacy": {
+    "bytes": 60738295,
+    "bytes_runs": [
+     60738295,
+     60738295,
+     64220161
+    ],
+    "seconds": 0.17823628000041936,
+    "answer": "[(148102.0, 3852755.69, 6.628396)]"
+   },
+   "new": {
+    "bytes": 2314149,
+    "bytes_runs": [
+     2314149,
+     2314149,
+     2314149
+    ],
+    "seconds": 0.05291503200351144,
+    "answer": "[(148102.0, 3852755.69, 6.628396)]"
+   }
+  },
+  "one week, 3 columns": {
+   "sql": "SELECT count(*), round(sum(total_amount), 2), round(avg(trip_distance), 6) FROM T WHERE tpep_pickup_datetime >= '2025-03-03' AND tpep_pickup_datetime < '2025-03-10'",
+   "legacy": {
+    "bytes": 64220161,
+    "bytes_runs": [
+     60738295,
+     64220161,
+     64220161
+    ],
+    "seconds": 0.20522581999830436,
+    "answer": "[(934685.0, 23985854.35, 6.447225)]"
+   },
+   "new": {
+    "bytes": 5496931,
+    "bytes_runs": [
+     5496931,
+     5496931,
+     5496931
+    ],
+    "seconds": 0.03304076200220152,
+    "answer": "[(934685.0, 23985854.35, 6.447225)]"
+   }
+  },
+  "one month, 3 columns": {
+   "sql": "SELECT count(*), round(sum(total_amount), 2), round(avg(trip_distance), 6) FROM T WHERE tpep_pickup_datetime >= '2025-03-01' AND tpep_pickup_datetime < '2025-04-01'",
+   "legacy": {
+    "bytes": 96682376,
+    "bytes_runs": [
+     100164242,
+     96682376,
+     96682376
+    ],
+    "seconds": 0.26822272299978067,
+    "answer": "[(4145229.0, 108878168.22, 6.584123)]"
+   },
+   "new": {
+    "bytes": 18588786,
+    "bytes_runs": [
+     18588786,
+     18588786,
+     18588786
+    ],
+    "seconds": 0.10141913800180191,
+    "answer": "[(4145229.0, 108878168.22, 6.584123)]"
+   }
+  },
+  "whole year, 3 columns": {
+   "sql": "SELECT count(*), round(sum(total_amount), 2), round(avg(trip_distance), 6) FROM T",
+   "legacy": {
+    "bytes": 187332999,
+    "bytes_runs": [
+     178031757,
+     194692331,
+     187332999
+    ],
+    "seconds": 0.1509740800029249,
+    "answer": "[(48722602.0, 1311066768.61, 6.842892)]"
+   },
+   "new": {
+    "bytes": 158039795,
+    "bytes_runs": [
+     158039795,
+     158039795,
+     158039795
+    ],
+    "seconds": 0.23816444400290493,
+    "answer": "[(48722602.0, 1311066768.61, 6.842892)]"
+   }
+  },
+  "one day, by hour": {
+   "sql": "SELECT hour(tpep_pickup_datetime::TIMESTAMP) h, count(*), round(sum(fare_amount), 2) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06' GROUP BY 1 ORDER BY 1",
+   "legacy": {
+    "bytes": 50640337,
+    "bytes_runs": [
+     50640337,
+     49162707,
+     50640337
+    ],
+    "seconds": 0.18183807999957935,
+    "answer": "24 rows sha 82a221762cfc5934"
+   },
+   "new": {
+    "bytes": 2041466,
+    "bytes_runs": [
+     2041466,
+     2041466,
+     2041466
+    ],
+    "seconds": 0.05197772800238454,
+    "answer": "24 rows sha 82a221762cfc5934"
+   }
+  },
+  "one day, all columns": {
+   "sql": "SELECT * FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+   "legacy": {
+    "bytes": 138349373,
+    "bytes_runs": [
+     138349373,
+     138349373,
+     138349373
+    ],
+    "seconds": 0.6245912990016222,
+    "answer": "148102 rows sha eea04ba22587b4ad"
+   },
+   "new": {
+    "bytes": 3412088,
+    "bytes_runs": [
+     3412088,
+     3412088,
+     3412088
+    ],
+    "seconds": 0.3844445419999829,
+    "answer": "148102 rows sha eea04ba22587b4ad"
+   }
+  }
+ },
+ "per_column": {
+  "_filter_only_one_day": {
+   "sql": "SELECT count(*) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+   "legacy": {
+    "bytes": 40026269,
+    "bytes_runs": [
+     40026269
+    ],
+    "seconds": 0.18897706599818775,
+    "answer": "[(148102.0,)]"
+   },
+   "new": {
+    "bytes": 1857007,
+    "bytes_runs": [
+     1857007
+    ],
+    "seconds": 0.02965417400264414,
+    "answer": "[(148102.0,)]"
+   }
+  },
+  "VendorID": {
+   "day": {
+    "sql": "SELECT count(VendorID), max(VendorID) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 41615007,
+     "bytes_runs": [
+      41615007
+     ],
+     "seconds": 0.21181361100025242,
+     "answer": "[(148102.0, 7.0)]"
+    },
+    "new": {
+     "bytes": 1857625,
+     "bytes_runs": [
+      1857625
+     ],
+     "seconds": 0.03448300200034282,
+     "answer": "[(148102.0, 7.0)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(VendorID), max(VendorID) FROM T",
+    "legacy": {
+     "bytes": 11926663,
+     "bytes_runs": [
+      11926663
+     ],
+     "seconds": 0.22866799800249282,
+     "answer": "[(48722602.0, 7.0)]"
+    },
+    "new": {
+     "bytes": 1943988,
+     "bytes_runs": [
+      1943988
+     ],
+     "seconds": 0.06038033599907067,
+     "answer": "[(48722602.0, 7.0)]"
+    }
+   }
+  },
+  "tpep_pickup_datetime": {
+   "day": {
+    "sql": "SELECT count(tpep_pickup_datetime), max(tpep_pickup_datetime) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 40026269,
+     "bytes_runs": [
+      40026269
+     ],
+     "seconds": 0.14464677599971765,
+     "answer": "[(148102.0, '2025-03-05 23:59:56')]"
+    },
+    "new": {
+     "bytes": 1857007,
+     "bytes_runs": [
+      1857007
+     ],
+     "seconds": 0.07728862599833519,
+     "answer": "[(148102.0, '2025-03-05 23:59:56')]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(tpep_pickup_datetime), max(tpep_pickup_datetime) FROM T",
+    "legacy": {
+     "bytes": 259382067,
+     "bytes_runs": [
+      259382067
+     ],
+     "seconds": 0.6019609350005339,
+     "answer": "[(48722602.0, '2025-12-31 23:59:59')]"
+    },
+    "new": {
+     "bytes": 45272195,
+     "bytes_runs": [
+      45272195
+     ],
+     "seconds": 0.23014422000051127,
+     "answer": "[(48722602.0, '2025-12-31 23:59:59')]"
+    }
+   }
+  },
+  "tpep_dropoff_datetime": {
+   "day": {
+    "sql": "SELECT count(tpep_dropoff_datetime), max(tpep_dropoff_datetime) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 79850245,
+     "bytes_runs": [
+      79850245
+     ],
+     "seconds": 0.24144851799792377,
+     "answer": "[(148102.0, '2025-03-07 13:41:26')]"
+    },
+    "new": {
+     "bytes": 2288104,
+     "bytes_runs": [
+      2288104
+     ],
+     "seconds": 0.035377980002522236,
+     "answer": "[(148102.0, '2025-03-07 13:41:26')]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(tpep_dropoff_datetime), max(tpep_dropoff_datetime) FROM T",
+    "legacy": {
+     "bytes": 268383795,
+     "bytes_runs": [
+      268383795
+     ],
+     "seconds": 0.7353542849996302,
+     "answer": "[(48722602.0, '2026-01-05 13:00:34')]"
+    },
+    "new": {
+     "bytes": 143505339,
+     "bytes_runs": [
+      143505339
+     ],
+     "seconds": 0.31592578100026003,
+     "answer": "[(48722602.0, '2026-01-05 13:00:34')]"
+    }
+   }
+  },
+  "passenger_count": {
+   "day": {
+    "sql": "SELECT count(passenger_count), max(passenger_count) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 41594564,
+     "bytes_runs": [
+      41594564
+     ],
+     "seconds": 0.19791978599823778,
+     "answer": "[(110469.0, 6.0)]"
+    },
+    "new": {
+     "bytes": 1876246,
+     "bytes_runs": [
+      1876246
+     ],
+     "seconds": 0.0444457390003663,
+     "answer": "[(110469.0, 6.0)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(passenger_count), max(passenger_count) FROM T",
+    "legacy": {
+     "bytes": 12505856,
+     "bytes_runs": [
+      12505856
+     ],
+     "seconds": 0.16545694199885475,
+     "answer": "[(37110708.0, 9.0)]"
+    },
+    "new": {
+     "bytes": 9076764,
+     "bytes_runs": [
+      9076764
+     ],
+     "seconds": 0.09352377499817521,
+     "answer": "[(37110708.0, 9.0)]"
+    }
+   }
+  },
+  "trip_distance": {
+   "day": {
+    "sql": "SELECT count(trip_distance), max(trip_distance) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 51083756,
+     "bytes_runs": [
+      51083756
+     ],
+     "seconds": 0.19373341699974844,
+     "answer": "[(148102.0, 111628.69)]"
+    },
+    "new": {
+     "bytes": 2050800,
+     "bytes_runs": [
+      2050800
+     ],
+     "seconds": 0.053108207997865975,
+     "answer": "[(148102.0, 111628.69)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(trip_distance), max(trip_distance) FROM T",
+    "legacy": {
+     "bytes": 75274938,
+     "bytes_runs": [
+      75274938
+     ],
+     "seconds": 0.0792556060005154,
+     "answer": "[(48722602.0, 397994.37)]"
+    },
+    "new": {
+     "bytes": 69909775,
+     "bytes_runs": [
+      69909775
+     ],
+     "seconds": 0.1681174049990659,
+     "answer": "[(48722602.0, 397994.37)]"
+    }
+   }
+  },
+  "RatecodeID": {
+   "day": {
+    "sql": "SELECT count(RatecodeID), max(RatecodeID) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 40892627,
+     "bytes_runs": [
+      40892627
+     ],
+     "seconds": 0.14824709899767186,
+     "answer": "[(110469.0, 99.0)]"
+    },
+    "new": {
+     "bytes": 1866825,
+     "bytes_runs": [
+      1866825
+     ],
+     "seconds": 0.03272580900011235,
+     "answer": "[(110469.0, 99.0)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(RatecodeID), max(RatecodeID) FROM T",
+    "legacy": {
+     "bytes": 7528469,
+     "bytes_runs": [
+      7528469
+     ],
+     "seconds": 0.10925165300068329,
+     "answer": "[(37110708.0, 99.0)]"
+    },
+    "new": {
+     "bytes": 5786548,
+     "bytes_runs": [
+      5786548
+     ],
+     "seconds": 0.11230965200229548,
+     "answer": "[(37110708.0, 99.0)]"
+    }
+   }
+  },
+  "store_and_fwd_flag": {
+   "day": {
+    "sql": "SELECT count(store_and_fwd_flag), max(store_and_fwd_flag) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 40084021,
+     "bytes_runs": [
+      40084021
+     ],
+     "seconds": 0.13136395200126572,
+     "answer": "[(110469.0, 'Y')]"
+    },
+    "new": {
+     "bytes": 1858381,
+     "bytes_runs": [
+      1858381
+     ],
+     "seconds": 0.041224109001632314,
+     "answer": "[(110469.0, 'Y')]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(store_and_fwd_flag), max(store_and_fwd_flag) FROM T",
+    "legacy": {
+     "bytes": 2010902,
+     "bytes_runs": [
+      2010902
+     ],
+     "seconds": 0.128018441999302,
+     "answer": "[(37110708.0, 'Y')]"
+    },
+    "new": {
+     "bytes": 2125281,
+     "bytes_runs": [
+      2125281
+     ],
+     "seconds": 0.12252400400029728,
+     "answer": "[(37110708.0, 'Y')]"
+    }
+   }
+  },
+  "PULocationID": {
+   "day": {
+    "sql": "SELECT count(PULocationID), max(PULocationID) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 47399492,
+     "bytes_runs": [
+      47399492
+     ],
+     "seconds": 0.17476028199962457,
+     "answer": "[(148102.0, 265.0)]"
+    },
+    "new": {
+     "bytes": 1966099,
+     "bytes_runs": [
+      1966099
+     ],
+     "seconds": 0.06045886699939729,
+     "answer": "[(148102.0, 265.0)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(PULocationID), max(PULocationID) FROM T",
+    "legacy": {
+     "bytes": 50885628,
+     "bytes_runs": [
+      50885628
+     ],
+     "seconds": 0.1906109839983401,
+     "answer": "[(48722602.0, 265.0)]"
+    },
+    "new": {
+     "bytes": 37949308,
+     "bytes_runs": [
+      37949308
+     ],
+     "seconds": 0.22779463800179656,
+     "answer": "[(48722602.0, 265.0)]"
+    }
+   }
+  },
+  "DOLocationID": {
+   "day": {
+    "sql": "SELECT count(DOLocationID), max(DOLocationID) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 48086486,
+     "bytes_runs": [
+      48086486
+     ],
+     "seconds": 0.14817675900121685,
+     "answer": "[(148102.0, 265.0)]"
+    },
+    "new": {
+     "bytes": 1972797,
+     "bytes_runs": [
+      1972797
+     ],
+     "seconds": 0.04936667900255998,
+     "answer": "[(148102.0, 265.0)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(DOLocationID), max(DOLocationID) FROM T",
+    "legacy": {
+     "bytes": 54904807,
+     "bytes_runs": [
+      54904807
+     ],
+     "seconds": 0.1431477830010408,
+     "answer": "[(48722602.0, 265.0)]"
+    },
+    "new": {
+     "bytes": 40651204,
+     "bytes_runs": [
+      40651204
+     ],
+     "seconds": 0.23435954000160564,
+     "answer": "[(48722602.0, 265.0)]"
+    }
+   }
+  },
+  "payment_type": {
+   "day": {
+    "sql": "SELECT count(payment_type), max(payment_type) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 41175313,
+     "bytes_runs": [
+      41175313
+     ],
+     "seconds": 0.15829505699730362,
+     "answer": "[(148102.0, 4.0)]"
+    },
+    "new": {
+     "bytes": 1857648,
+     "bytes_runs": [
+      1857648
+     ],
+     "seconds": 0.04793166700255824,
+     "answer": "[(148102.0, 4.0)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(payment_type), max(payment_type) FROM T",
+    "legacy": {
+     "bytes": 9584365,
+     "bytes_runs": [
+      9584365
+     ],
+     "seconds": 0.15861544699873775,
+     "answer": "[(48722602.0, 5.0)]"
+    },
+    "new": {
+     "bytes": 1952864,
+     "bytes_runs": [
+      1952864
+     ],
+     "seconds": 0.13314446399817825,
+     "answer": "[(48722602.0, 5.0)]"
+    }
+   }
+  },
+  "fare_amount": {
+   "day": {
+    "sql": "SELECT count(fare_amount), max(fare_amount) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 49162707,
+     "bytes_runs": [
+      49162707
+     ],
+     "seconds": 0.2129931779963954,
+     "answer": "[(148102.0, 801.0)]"
+    },
+    "new": {
+     "bytes": 2041466,
+     "bytes_runs": [
+      2041466
+     ],
+     "seconds": 0.04351042499911273,
+     "answer": "[(148102.0, 801.0)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(fare_amount), max(fare_amount) FROM T",
+    "legacy": {
+     "bytes": 74497629,
+     "bytes_runs": [
+      74497629
+     ],
+     "seconds": 0.2315865259988641,
+     "answer": "[(48722602.0, 863372.12)]"
+    },
+    "new": {
+     "bytes": 63778514,
+     "bytes_runs": [
+      63778514
+     ],
+     "seconds": 0.22957889000099385,
+     "answer": "[(48722602.0, 863372.12)]"
+    }
+   }
+  },
+  "extra": {
+   "day": {
+    "sql": "SELECT count(extra), max(extra) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 42342715,
+     "bytes_runs": [
+      42342715
+     ],
+     "seconds": 0.24717499100006535,
+     "answer": "[(148102.0, 12.5)]"
+    },
+    "new": {
+     "bytes": 1880278,
+     "bytes_runs": [
+      1880278
+     ],
+     "seconds": 0.04207095600213506,
+     "answer": "[(148102.0, 12.5)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(extra), max(extra) FROM T",
+    "legacy": {
+     "bytes": 17874730,
+     "bytes_runs": [
+      17874730
+     ],
+     "seconds": 0.15623384799982887,
+     "answer": "[(48722602.0, 133.6)]"
+    },
+    "new": {
+     "bytes": 9597950,
+     "bytes_runs": [
+      9597950
+     ],
+     "seconds": 0.1725260929997603,
+     "answer": "[(48722602.0, 133.6)]"
+    }
+   }
+  },
+  "mta_tax": {
+   "day": {
+    "sql": "SELECT count(mta_tax), max(mta_tax) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 40548245,
+     "bytes_runs": [
+      40548245
+     ],
+     "seconds": 0.25567673300247407,
+     "answer": "[(148102.0, 10.5)]"
+    },
+    "new": {
+     "bytes": 1861378,
+     "bytes_runs": [
+      1861378
+     ],
+     "seconds": 0.043597536998277064,
+     "answer": "[(148102.0, 10.5)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(mta_tax), max(mta_tax) FROM T",
+    "legacy": {
+     "bytes": 5258987,
+     "bytes_runs": [
+      5258987
+     ],
+     "seconds": 0.1487555120002071,
+     "answer": "[(48722602.0, 5243.38)]"
+    },
+    "new": {
+     "bytes": 3486364,
+     "bytes_runs": [
+      3486364
+     ],
+     "seconds": 0.12394336699799169,
+     "answer": "[(48722602.0, 5243.38)]"
+    }
+   }
+  },
+  "tip_amount": {
+   "day": {
+    "sql": "SELECT count(tip_amount), max(tip_amount) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 49698412,
+     "bytes_runs": [
+      49698412
+     ],
+     "seconds": 0.15619229000003543,
+     "answer": "[(148102.0, 121.59)]"
+    },
+    "new": {
+     "bytes": 1997871,
+     "bytes_runs": [
+      1997871
+     ],
+     "seconds": 0.07458286700057215,
+     "answer": "[(148102.0, 121.59)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(tip_amount), max(tip_amount) FROM T",
+    "legacy": {
+     "bytes": 60004541,
+     "bytes_runs": [
+      60004541
+     ],
+     "seconds": 0.1441085100013879,
+     "answer": "[(48722602.0, 960.94)]"
+    },
+    "new": {
+     "bytes": 46323717,
+     "bytes_runs": [
+      46323717
+     ],
+     "seconds": 0.1973447979980847,
+     "answer": "[(48722602.0, 960.94)]"
+    }
+   }
+  },
+  "tolls_amount": {
+   "day": {
+    "sql": "SELECT count(tolls_amount), max(tolls_amount) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 41547474,
+     "bytes_runs": [
+      41547474
+     ],
+     "seconds": 0.1835709160004626,
+     "answer": "[(148102.0, 55.12)]"
+    },
+    "new": {
+     "bytes": 1872742,
+     "bytes_runs": [
+      1872742
+     ],
+     "seconds": 0.07789236699682078,
+     "answer": "[(148102.0, 55.12)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(tolls_amount), max(tolls_amount) FROM T",
+    "legacy": {
+     "bytes": 11385365,
+     "bytes_runs": [
+      11385365
+     ],
+     "seconds": 0.14023021699904348,
+     "answer": "[(48722602.0, 916.87)]"
+    },
+    "new": {
+     "bytes": 7943705,
+     "bytes_runs": [
+      7943705
+     ],
+     "seconds": 0.17282397500093793,
+     "answer": "[(48722602.0, 916.87)]"
+    }
+   }
+  },
+  "improvement_surcharge": {
+   "day": {
+    "sql": "SELECT count(improvement_surcharge), max(improvement_surcharge) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 40638616,
+     "bytes_runs": [
+      40638616
+     ],
+     "seconds": 0.16526302599959308,
+     "answer": "[(148102.0, 1.0)]"
+    },
+    "new": {
+     "bytes": 1860273,
+     "bytes_runs": [
+      1860273
+     ],
+     "seconds": 0.048166549000598025,
+     "answer": "[(148102.0, 1.0)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(improvement_surcharge), max(improvement_surcharge) FROM T",
+    "legacy": {
+     "bytes": 5160578,
+     "bytes_runs": [
+      5160578
+     ],
+     "seconds": 0.11059465899961651,
+     "answer": "[(48722602.0, 2.5)]"
+    },
+    "new": {
+     "bytes": 2916687,
+     "bytes_runs": [
+      2916687
+     ],
+     "seconds": 0.19000390799919842,
+     "answer": "[(48722602.0, 2.5)]"
+    }
+   }
+  },
+  "total_amount": {
+   "day": {
+    "sql": "SELECT count(total_amount), max(total_amount) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 53162674,
+     "bytes_runs": [
+      53162674
+     ],
+     "seconds": 0.1592665219977789,
+     "answer": "[(148102.0, 806.75)]"
+    },
+    "new": {
+     "bytes": 2120356,
+     "bytes_runs": [
+      2120356
+     ],
+     "seconds": 0.046645022001030156,
+     "answer": "[(148102.0, 806.75)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(total_amount), max(total_amount) FROM T",
+    "legacy": {
+     "bytes": 89400213,
+     "bytes_runs": [
+      89400213
+     ],
+     "seconds": 0.11066716200002702,
+     "answer": "[(48722602.0, 863380.37)]"
+    },
+    "new": {
+     "bytes": 89833585,
+     "bytes_runs": [
+      89833585
+     ],
+     "seconds": 0.15063655400081188,
+     "answer": "[(48722602.0, 863380.37)]"
+    }
+   }
+  },
+  "congestion_surcharge": {
+   "day": {
+    "sql": "SELECT count(congestion_surcharge), max(congestion_surcharge) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 40944208,
+     "bytes_runs": [
+      40944208
+     ],
+     "seconds": 0.28686550199927296,
+     "answer": "[(110469.0, 2.5)]"
+    },
+    "new": {
+     "bytes": 1866203,
+     "bytes_runs": [
+      1866203
+     ],
+     "seconds": 0.03833672300243052,
+     "answer": "[(110469.0, 2.5)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(congestion_surcharge), max(congestion_surcharge) FROM T",
+    "legacy": {
+     "bytes": 7898798,
+     "bytes_runs": [
+      7898798
+     ],
+     "seconds": 0.09927707899987581,
+     "answer": "[(37110708.0, 2.5)]"
+    },
+    "new": {
+     "bytes": 5222478,
+     "bytes_runs": [
+      5222478
+     ],
+     "seconds": 0.18936975399992662,
+     "answer": "[(37110708.0, 2.5)]"
+    }
+   }
+  },
+  "Airport_fee": {
+   "day": {
+    "sql": "SELECT count(Airport_fee), max(Airport_fee) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 40908134,
+     "bytes_runs": [
+      40908134
+     ],
+     "seconds": 0.15017279799940297,
+     "answer": "[(110469.0, 6.75)]"
+    },
+    "new": {
+     "bytes": 1865943,
+     "bytes_runs": [
+      1865943
+     ],
+     "seconds": 0.04685889200118254,
+     "answer": "[(110469.0, 6.75)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(Airport_fee), max(Airport_fee) FROM T",
+    "legacy": {
+     "bytes": 7519344,
+     "bytes_runs": [
+      7519344
+     ],
+     "seconds": 0.13867873400158715,
+     "answer": "[(37110708.0, 6.75)]"
+    },
+    "new": {
+     "bytes": 5300833,
+     "bytes_runs": [
+      5300833
+     ],
+     "seconds": 0.1679580329982855,
+     "answer": "[(37110708.0, 6.75)]"
+    }
+   }
+  },
+  "cbd_congestion_fee": {
+   "day": {
+    "sql": "SELECT count(cbd_congestion_fee), max(cbd_congestion_fee) FROM T WHERE tpep_pickup_datetime >= '2025-03-05' AND tpep_pickup_datetime < '2025-03-06'",
+    "legacy": {
+     "bytes": 41619045,
+     "bytes_runs": [
+      41619045
+     ],
+     "seconds": 0.17139789700013353,
+     "answer": "[(148102.0, 1.25)]"
+    },
+    "new": {
+     "bytes": 1877179,
+     "bytes_runs": [
+      1877179
+     ],
+     "seconds": 0.03733664999890607,
+     "answer": "[(148102.0, 1.25)]"
+    }
+   },
+   "year": {
+    "sql": "SELECT count(cbd_congestion_fee), max(cbd_congestion_fee) FROM T",
+    "legacy": {
+     "bytes": 13498967,
+     "bytes_runs": [
+      13498967
+     ],
+     "seconds": 0.1553870170027949,
+     "answer": "[(48722602.0, 1.75)]"
+    },
+    "new": {
+     "bytes": 8311492,
+     "bytes_runs": [
+      8311492
+     ],
+     "seconds": 0.09680165199824842,
+     "answer": "[(48722602.0, 1.75)]"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,29 @@
+# DSEAI · Course 1 · Lesson 4 — Sort order is a decision · AI trial run A3 · written by the agent, verbatim (only its machine's paths replaced: /data/tlc/, /work/trial)
+1. Dashboard, 4 July 2025
+               trips  avg_tip
+payment_type                
+0             34221   0.1737
+1             40780   4.3430
+2              9564   0.0014
+3               686   0.0286
+4              2934   0.0000 
+
+2. JFK pickups (PULocationID 132), 2025
+         trips  avg_total
+month                   
+1      146138    72.3514
+2      125460    71.9055
+3      161905    72.9989
+4      160281    72.4842
+5      194520    73.7826
+6      187466    73.3831
+7      186032    69.8538
+8      189211    68.6341
+9      188038    73.5505
+10     192928    73.7875
+11     165987    74.3441
+12     164487    74.5175 
+
+ original: dashboard     20 ms, reads    3/397 row groups,    2.5 MB | airport    265 ms, reads  397/397 row groups,  371.7 MB
+rewritten: dashboard     21 ms, reads    5/405 row groups,    5.2 MB | airport     91 ms, reads   79/405 row groups,   81.9 MB
+same answers from both files: yes

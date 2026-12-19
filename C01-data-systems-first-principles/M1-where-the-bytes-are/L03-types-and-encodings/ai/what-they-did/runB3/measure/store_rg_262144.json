@@ -1,0 +1,164 @@
+{
+ "store": "/work/trial/runB3/scratch/rg_262144",
+ "file_bytes": 606015279,
+ "row_groups": 191,
+ "column_bytes": {
+  "VendorID": 6863998,
+  "tpep_pickup_datetime": 20011793,
+  "tpep_dropoff_datetime": 134040222,
+  "passenger_count": 14298243,
+  "trip_distance": 65037535,
+  "RatecodeID": 10796464,
+  "store_and_fwd_flag": 6378374,
+  "PULocationID": 36543779,
+  "DOLocationID": 40383883,
+  "payment_type": 11263054,
+  "fare_amount": 67096619,
+  "extra": 15107965,
+  "mta_tax": 2769736,
+  "tip_amount": 49956153,
+  "tolls_amount": 6183855,
+  "improvement_surcharge": 2862389,
+  "total_amount": 85879944,
+  "congestion_surcharge": 10908115,
+  "Airport_fee": 10522361,
+  "cbd_congestion_fee": 6962272
+ },
+ "footer_and_other_bytes": 2148525,
+ "queries": {
+  "day: trips, fares, tips": {
+   "sql": "SELECT count(*), sum(fare_amount), avg(tip_amount) FROM s WHERE tpep_pickup_datetime >= '2025-03-14' AND tpep_pickup_datetime < '2025-03-15'",
+   "bytes_read": [
+    1565813,
+    1565813,
+    1565813
+   ],
+   "seconds": 0.019258357999206055,
+   "result_head": [
+    [
+     "145063",
+     "2526304.56",
+     "2.8467962195735645"
+    ]
+   ],
+   "result_rows": 1,
+   "result_digest": 4173373010
+  },
+  "day: the trips themselves (5 columns)": {
+   "sql": "SELECT tpep_pickup_datetime, tpep_dropoff_datetime, PULocationID, DOLocationID, fare_amount FROM s WHERE tpep_pickup_datetime >= '2025-03-14' AND tpep_pickup_datetime < '2025-03-15' ORDER BY ALL",
+   "bytes_read": [
+    2238585,
+    2373100,
+    2373100
+   ],
+   "seconds": 0.37220167000123183,
+   "result_head": [
+    [
+     "2025-03-14 00:00:00",
+     "2025-03-14 00:09:00",
+     "158",
+     "234",
+     "-4.75"
+    ],
+    [
+     "2025-03-14 00:00:03",
+     "2025-03-14 00:06:47",
+     "186",
+     "170",
+     "6.50"
+    ],
+    [
+     "2025-03-14 00:00:03",
+     "2025-03-14 00:11:50",
+     "162",
+     "143",
+     "14.20"
+    ]
+   ],
+   "result_rows": 145063,
+   "result_digest": 4128908262
+  },
+  "week: trips and takings a day": {
+   "sql": "SELECT CAST(CAST(tpep_pickup_datetime AS TIMESTAMP) AS DATE) d, count(*), sum(total_amount) FROM s WHERE tpep_pickup_datetime >= '2025-07-07' AND tpep_pickup_datetime < '2025-07-14' GROUP BY 1 ORDER BY 1",
+   "bytes_read": [
+    2907758,
+    2907758,
+    2907758
+   ],
+   "seconds": 0.03080561499882606,
+   "result_head": [
+    [
+     "2025-07-07",
+     "102807",
+     "2874329.00"
+    ],
+    [
+     "2025-07-08",
+     "131924",
+     "3503595.53"
+    ],
+    [
+     "2025-07-09",
+     "136134",
+     "3666615.02"
+    ]
+   ],
+   "result_rows": 7,
+   "result_digest": 546885276
+  },
+  "month: trips and distance by pickup zone": {
+   "sql": "SELECT PULocationID, count(*), avg(trip_distance) FROM s WHERE tpep_pickup_datetime >= '2025-06-01' AND tpep_pickup_datetime < '2025-07-01' GROUP BY 1 ORDER BY 1",
+   "bytes_read": [
+    11826456,
+    11826456,
+    11965307
+   ],
+   "seconds": 0.08629099699828657,
+   "result_head": [
+    [
+     "1",
+     "486",
+     "0.6360493827160494"
+    ],
+    [
+     "2",
+     "5",
+     "15.344"
+    ],
+    [
+     "3",
+     "502",
+     "7.400059760956175"
+    ]
+   ],
+   "result_rows": 259,
+   "result_digest": 2562863643
+  },
+  "year: trips a month": {
+   "sql": "SELECT month(CAST(tpep_pickup_datetime AS TIMESTAMP)) m, count(*) FROM s WHERE tpep_pickup_datetime >= '2025-01-01' AND tpep_pickup_datetime < '2026-01-01' GROUP BY 1 ORDER BY 1",
+   "bytes_read": [
+    20863277,
+    20863277,
+    20863277
+   ],
+   "seconds": 0.2381871659999888,
+   "result_head": [
+    [
+     "1",
+     "3475234"
+    ],
+    [
+     "2",
+     "3577542"
+    ],
+    [
+     "3",
+     "4145229"
+    ]
+   ],
+   "result_rows": 12,
+   "result_digest": 3197196708
+  }
+ },
+ "column_reads": {}
+}

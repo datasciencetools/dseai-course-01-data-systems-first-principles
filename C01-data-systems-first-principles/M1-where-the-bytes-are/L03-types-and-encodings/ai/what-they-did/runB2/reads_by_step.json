@@ -1,0 +1,472 @@
+{
+ "S0 legacy": {
+  "one day, 3 columns": {
+   "bytes": 64220161,
+   "answer": "[(148102.0, 3852755.69, 6.628396)]"
+  },
+  "one week, 3 columns": {
+   "bytes": 60738295,
+   "answer": "[(934685.0, 23985854.35, 6.447225)]"
+  },
+  "one day, all columns": {
+   "bytes": 138349373,
+   "answer": "148102 rows sha eea04ba22587b4ad"
+  },
+  "one day: VendorID": {
+   "bytes": 41380418,
+   "answer": "[(148102.0, 7.0)]"
+  },
+  "one day: tpep_pickup_datetime": {
+   "bytes": 40026269,
+   "answer": "[(148102.0, '2025-03-05 23:59:56')]"
+  },
+  "one day: tpep_dropoff_datetime": {
+   "bytes": 74127778,
+   "answer": "[(148102.0, '2025-03-07 13:41:26')]"
+  },
+  "one day: passenger_count": {
+   "bytes": 41594564,
+   "answer": "[(110469.0, 6.0)]"
+  },
+  "one day: trip_distance": {
+   "bytes": 49491000,
+   "answer": "[(148102.0, 111628.69)]"
+  },
+  "one day: RatecodeID": {
+   "bytes": 40892627,
+   "answer": "[(110469.0, 99.0)]"
+  },
+  "one day: store_and_fwd_flag": {
+   "bytes": 40091552,
+   "answer": "[(110469.0, 'Y')]"
+  },
+  "one day: PULocationID": {
+   "bytes": 47399492,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: DOLocationID": {
+   "bytes": 46921727,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: payment_type": {
+   "bytes": 41175313,
+   "answer": "[(148102.0, 4.0)]"
+  },
+  "one day: fare_amount": {
+   "bytes": 50640337,
+   "answer": "[(148102.0, 801.0)]"
+  },
+  "one day: extra": {
+   "bytes": 42342715,
+   "answer": "[(148102.0, 12.5)]"
+  },
+  "one day: mta_tax": {
+   "bytes": 40648738,
+   "answer": "[(148102.0, 10.5)]"
+  },
+  "one day: tip_amount": {
+   "bytes": 48164360,
+   "answer": "[(148102.0, 121.59)]"
+  },
+  "one day: tolls_amount": {
+   "bytes": 41318221,
+   "answer": "[(148102.0, 55.12)]"
+  },
+  "one day: improvement_surcharge": {
+   "bytes": 40530169,
+   "answer": "[(148102.0, 1.0)]"
+  },
+  "one day: total_amount": {
+   "bytes": 51273564,
+   "answer": "[(148102.0, 806.75)]"
+  },
+  "one day: congestion_surcharge": {
+   "bytes": 40944208,
+   "answer": "[(110469.0, 2.5)]"
+  },
+  "one day: Airport_fee": {
+   "bytes": 41074932,
+   "answer": "[(110469.0, 6.75)]"
+  },
+  "one day: cbd_congestion_fee": {
+   "bytes": 41881040,
+   "answer": "[(148102.0, 1.25)]"
+  }
+ },
+ "S1 types": {
+  "one day, 3 columns": {
+   "bytes": 54296164,
+   "answer": "[(148102.0, 3852755.69, 6.628396)]"
+  },
+  "one week, 3 columns": {
+   "bytes": 54296164,
+   "answer": "[(934685.0, 23985854.35, 6.447225)]"
+  },
+  "one day, all columns": {
+   "bytes": 141701247,
+   "answer": "148102 rows sha eea04ba22587b4ad"
+  },
+  "one day: VendorID": {
+   "bytes": 34933192,
+   "answer": "[(148102.0, 7.0)]"
+  },
+  "one day: tpep_pickup_datetime": {
+   "bytes": 33584138,
+   "answer": "[(148102.0, '2025-03-05 23:59:56')]"
+  },
+  "one day: tpep_dropoff_datetime": {
+   "bytes": 66354615,
+   "answer": "[(148102.0, '2025-03-07 13:41:26')]"
+  },
+  "one day: passenger_count": {
+   "bytes": 35148051,
+   "answer": "[(110469.0, 6.0)]"
+  },
+  "one day: trip_distance": {
+   "bytes": 43048869,
+   "answer": "[(148102.0, 111628.69)]"
+  },
+  "one day: RatecodeID": {
+   "bytes": 34629073,
+   "answer": "[(110469.0, 99.0)]"
+  },
+  "one day: store_and_fwd_flag": {
+   "bytes": 33649421,
+   "answer": "[(110469.0, 'Y')]"
+  },
+  "one day: PULocationID": {
+   "bytes": 39896162,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: DOLocationID": {
+   "bytes": 41638413,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: payment_type": {
+   "bytes": 34948192,
+   "answer": "[(148102.0, 4.0)]"
+  },
+  "one day: fare_amount": {
+   "bytes": 42720576,
+   "answer": "[(148102.0, 801.0)]"
+  },
+  "one day: extra": {
+   "bytes": 36330139,
+   "answer": "[(148102.0, 12.5)]"
+  },
+  "one day: mta_tax": {
+   "bytes": 34106114,
+   "answer": "[(148102.0, 10.5)]"
+  },
+  "one day: tip_amount": {
+   "bytes": 43256281,
+   "answer": "[(148102.0, 121.59)]"
+  },
+  "one day: tolls_amount": {
+   "bytes": 34876090,
+   "answer": "[(148102.0, 55.12)]"
+  },
+  "one day: improvement_surcharge": {
+   "bytes": 34196485,
+   "answer": "[(148102.0, 1.0)]"
+  },
+  "one day: total_amount": {
+   "bytes": 46720543,
+   "answer": "[(148102.0, 806.75)]"
+  },
+  "one day: congestion_surcharge": {
+   "bytes": 34685923,
+   "answer": "[(110469.0, 2.5)]"
+  },
+  "one day: Airport_fee": {
+   "bytes": 34632801,
+   "answer": "[(110469.0, 6.75)]"
+  },
+  "one day: cbd_congestion_fee": {
+   "bytes": 35438909,
+   "answer": "[(148102.0, 1.25)]"
+  }
+ },
+ "S2 layout": {
+  "one day, 3 columns": {
+   "bytes": 2680245,
+   "answer": "[(148102.0, 3852755.69, 6.628396)]"
+  },
+  "one week, 3 columns": {
+   "bytes": 8698532,
+   "answer": "[(934685.0, 23985854.35, 6.447225)]"
+  },
+  "one day, all columns": {
+   "bytes": 4111321,
+   "answer": "148102 rows sha eea04ba22587b4ad"
+  },
+  "one day: VendorID": {
+   "bytes": 2183534,
+   "answer": "[(148102.0, 7.0)]"
+  },
+  "one day: tpep_pickup_datetime": {
+   "bytes": 2182979,
+   "answer": "[(148102.0, '2025-03-05 23:59:56')]"
+  },
+  "one day: tpep_dropoff_datetime": {
+   "bytes": 2772555,
+   "answer": "[(148102.0, '2025-03-07 13:41:26')]"
+  },
+  "one day: passenger_count": {
+   "bytes": 2212079,
+   "answer": "[(110469.0, 6.0)]"
+  },
+  "one day: trip_distance": {
+   "bytes": 2397635,
+   "answer": "[(148102.0, 111628.69)]"
+  },
+  "one day: RatecodeID": {
+   "bytes": 2197465,
+   "answer": "[(110469.0, 99.0)]"
+  },
+  "one day: store_and_fwd_flag": {
+   "bytes": 2184593,
+   "answer": "[(110469.0, 'Y')]"
+  },
+  "one day: PULocationID": {
+   "bytes": 2332901,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: DOLocationID": {
+   "bytes": 2332953,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: payment_type": {
+   "bytes": 2183557,
+   "answer": "[(148102.0, 4.0)]"
+  },
+  "one day: fare_amount": {
+   "bytes": 2402286,
+   "answer": "[(148102.0, 801.0)]"
+  },
+  "one day: extra": {
+   "bytes": 2214266,
+   "answer": "[(148102.0, 12.5)]"
+  },
+  "one day: mta_tax": {
+   "bytes": 2188843,
+   "answer": "[(148102.0, 10.5)]"
+  },
+  "one day: tip_amount": {
+   "bytes": 2339931,
+   "answer": "[(148102.0, 121.59)]"
+  },
+  "one day: tolls_amount": {
+   "bytes": 2206112,
+   "answer": "[(148102.0, 55.12)]"
+  },
+  "one day: improvement_surcharge": {
+   "bytes": 2187359,
+   "answer": "[(148102.0, 1.0)]"
+  },
+  "one day: total_amount": {
+   "bytes": 2465589,
+   "answer": "[(148102.0, 806.75)]"
+  },
+  "one day: congestion_surcharge": {
+   "bytes": 2196071,
+   "answer": "[(110469.0, 2.5)]"
+  },
+  "one day: Airport_fee": {
+   "bytes": 2195734,
+   "answer": "[(110469.0, 6.75)]"
+  },
+  "one day: cbd_congestion_fee": {
+   "bytes": 2211480,
+   "answer": "[(148102.0, 1.25)]"
+  }
+ },
+ "S3 zstd": {
+  "one day, 3 columns": {
+   "bytes": 2575532,
+   "answer": "[(148102.0, 3852755.69, 6.628396)]"
+  },
+  "one week, 3 columns": {
+   "bytes": 7201618,
+   "answer": "[(934685.0, 23985854.35, 6.447225)]"
+  },
+  "one day, all columns": {
+   "bytes": 3698932,
+   "answer": "148102 rows sha eea04ba22587b4ad"
+  },
+  "one day: VendorID": {
+   "bytes": 2119008,
+   "answer": "[(148102.0, 7.0)]"
+  },
+  "one day: tpep_pickup_datetime": {
+   "bytes": 2118390,
+   "answer": "[(148102.0, '2025-03-05 23:59:56')]"
+  },
+  "one day: tpep_dropoff_datetime": {
+   "bytes": 2574948,
+   "answer": "[(148102.0, '2025-03-07 13:41:26')]"
+  },
+  "one day: passenger_count": {
+   "bytes": 2137629,
+   "answer": "[(110469.0, 6.0)]"
+  },
+  "one day: trip_distance": {
+   "bytes": 2312183,
+   "answer": "[(148102.0, 111628.69)]"
+  },
+  "one day: RatecodeID": {
+   "bytes": 2128208,
+   "answer": "[(110469.0, 99.0)]"
+  },
+  "one day: store_and_fwd_flag": {
+   "bytes": 2119764,
+   "answer": "[(110469.0, 'Y')]"
+  },
+  "one day: PULocationID": {
+   "bytes": 2227482,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: DOLocationID": {
+   "bytes": 2234180,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: payment_type": {
+   "bytes": 2119031,
+   "answer": "[(148102.0, 4.0)]"
+  },
+  "one day: fare_amount": {
+   "bytes": 2302849,
+   "answer": "[(148102.0, 801.0)]"
+  },
+  "one day: extra": {
+   "bytes": 2141661,
+   "answer": "[(148102.0, 12.5)]"
+  },
+  "one day: mta_tax": {
+   "bytes": 2122761,
+   "answer": "[(148102.0, 10.5)]"
+  },
+  "one day: tip_amount": {
+   "bytes": 2259254,
+   "answer": "[(148102.0, 121.59)]"
+  },
+  "one day: tolls_amount": {
+   "bytes": 2134125,
+   "answer": "[(148102.0, 55.12)]"
+  },
+  "one day: improvement_surcharge": {
+   "bytes": 2121656,
+   "answer": "[(148102.0, 1.0)]"
+  },
+  "one day: total_amount": {
+   "bytes": 2381739,
+   "answer": "[(148102.0, 806.75)]"
+  },
+  "one day: congestion_surcharge": {
+   "bytes": 2127586,
+   "answer": "[(110469.0, 2.5)]"
+  },
+  "one day: Airport_fee": {
+   "bytes": 2127326,
+   "answer": "[(110469.0, 6.75)]"
+  },
+  "one day: cbd_congestion_fee": {
+   "bytes": 2138562,
+   "answer": "[(148102.0, 1.25)]"
+  }
+ },
+ "S4 delta": {
+  "one day, 3 columns": {
+   "bytes": 2314149,
+   "answer": "[(148102.0, 3852755.69, 6.628396)]"
+  },
+  "one week, 3 columns": {
+   "bytes": 5496931,
+   "answer": "[(934685.0, 23985854.35, 6.447225)]"
+  },
+  "one day, all columns": {
+   "bytes": 3412088,
+   "answer": "148102 rows sha eea04ba22587b4ad"
+  },
+  "one day: VendorID": {
+   "bytes": 1857625,
+   "answer": "[(148102.0, 7.0)]"
+  },
+  "one day: tpep_pickup_datetime": {
+   "bytes": 1857007,
+   "answer": "[(148102.0, '2025-03-05 23:59:56')]"
+  },
+  "one day: tpep_dropoff_datetime": {
+   "bytes": 2288104,
+   "answer": "[(148102.0, '2025-03-07 13:41:26')]"
+  },
+  "one day: passenger_count": {
+   "bytes": 1876246,
+   "answer": "[(110469.0, 6.0)]"
+  },
+  "one day: trip_distance": {
+   "bytes": 2050800,
+   "answer": "[(148102.0, 111628.69)]"
+  },
+  "one day: RatecodeID": {
+   "bytes": 1866825,
+   "answer": "[(110469.0, 99.0)]"
+  },
+  "one day: store_and_fwd_flag": {
+   "bytes": 1858381,
+   "answer": "[(110469.0, 'Y')]"
+  },
+  "one day: PULocationID": {
+   "bytes": 1966099,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: DOLocationID": {
+   "bytes": 1972797,
+   "answer": "[(148102.0, 265.0)]"
+  },
+  "one day: payment_type": {
+   "bytes": 1857648,
+   "answer": "[(148102.0, 4.0)]"
+  },
+  "one day: fare_amount": {
+   "bytes": 2041466,
+   "answer": "[(148102.0, 801.0)]"
+  },
+  "one day: extra": {
+   "bytes": 1880278,
+   "answer": "[(148102.0, 12.5)]"
+  },
+  "one day: mta_tax": {
+   "bytes": 1861378,
+   "answer": "[(148102.0, 10.5)]"
+  },
+  "one day: tip_amount": {
+   "bytes": 1997871,
+   "answer": "[(148102.0, 121.59)]"
+  },
+  "one day: tolls_amount": {
+   "bytes": 1872742,
+   "answer": "[(148102.0, 55.12)]"
+  },
+  "one day: improvement_surcharge": {
+   "bytes": 1860273,
+   "answer": "[(148102.0, 1.0)]"
+  },
+  "one day: total_amount": {
+   "bytes": 2120356,
+   "answer": "[(148102.0, 806.75)]"
+  },
+  "one day: congestion_surcharge": {
+   "bytes": 1866203,
+   "answer": "[(110469.0, 2.5)]"
+  },
+  "one day: Airport_fee": {
+   "bytes": 1865943,
+   "answer": "[(110469.0, 6.75)]"
+  },
+  "one day: cbd_congestion_fee": {
+   "bytes": 1877179,
+   "answer": "[(148102.0, 1.25)]"
+  }
+ }
+}

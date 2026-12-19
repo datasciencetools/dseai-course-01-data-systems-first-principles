@@ -1,0 +1,111 @@
+{
+ "yellow_tripdata_2025-01.parquet": {
+  "rows_csv": 3475226,
+  "rows_new": 3475226,
+  "rows_old": 3475226,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-02.parquet": {
+  "rows_csv": 3577543,
+  "rows_new": 3577543,
+  "rows_old": 3577543,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-03.parquet": {
+  "rows_csv": 4145257,
+  "rows_new": 4145257,
+  "rows_old": 4145257,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-04.parquet": {
+  "rows_csv": 3970553,
+  "rows_new": 3970553,
+  "rows_old": 3970553,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-05.parquet": {
+  "rows_csv": 4591845,
+  "rows_new": 4591845,
+  "rows_old": 4591845,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-06.parquet": {
+  "rows_csv": 4322960,
+  "rows_new": 4322960,
+  "rows_old": 4322960,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-07.parquet": {
+  "rows_csv": 3898963,
+  "rows_new": 3898963,
+  "rows_old": 3898963,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-08.parquet": {
+  "rows_csv": 3574091,
+  "rows_new": 3574091,
+  "rows_old": 3574091,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-09.parquet": {
+  "rows_csv": 4251015,
+  "rows_new": 4251015,
+  "rows_old": 4251015,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-10.parquet": {
+  "rows_csv": 4428699,
+  "rows_new": 4428699,
+  "rows_old": 4428699,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-11.parquet": {
+  "rows_csv": 4181444,
+  "rows_new": 4181444,
+  "rows_old": 4181444,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "yellow_tripdata_2025-12.parquet": {
+  "rows_csv": 4305006,
+  "rows_new": 4305006,
+  "rows_old": 4305006,
+  "csv_rows_not_in_new": 0,
+  "new_rows_not_in_csv": 0,
+  "old_rows_not_in_new": 0,
+  "new_rows_not_in_old": 0
+ },
+ "_all_identical": true
+}

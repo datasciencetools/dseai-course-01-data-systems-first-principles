@@ -1,0 +1,2749 @@
+{
+ "versions": {
+  "duckdb": "2.0.1",
+  "pandas": "3.1.1",
+  "pyarrow": "26.0.1",
+  "python": "3.14.4",
+  "machine": "AMD Ryzen 9 6900HX with Radeon Graphics",
+  "threads": 16
+ },
+ "legacy": {
+  "files": 12,
+  "bytes": 1013668715,
+  "rows": 48722602,
+  "columns": 20,
+  "pickup_type": "large_string",
+  "pickup_bytes": 257809105,
+  "pickup_raw": 1084599081,
+  "dropoff_bytes": 266810833,
+  "text_columns": [
+   "store_and_fwd_flag",
+   "tpep_dropoff_datetime",
+   "tpep_pickup_datetime"
+  ],
+  "row_groups": 53
+ },
+ "day_legacy": {
+  "read": 342875592,
+  "seconds": 0.89362875200095,
+  "answer": "[(145063, 17.415223454637037)]",
+  "ten_runs": {
+   "least": 332226868,
+   "median": 342171267,
+   "most": 343212742
+  }
+ },
+ "year_legacy": {
+  "read": 74628603,
+  "seconds": 0.21142569899893715,
+  "answer": "[(48722602, 18.419375616473534)]"
+ },
+ "range_legacy": {
+  "read": 50747853,
+  "seconds": 0.25621280899940757,
+  "answer": "[(145063, 17.415223454637037)]"
+ },
+ "day_over_year": 4.594425973644448,
+ "columns_that_differ": {
+  "text": 0,
+  "typed": 0,
+  "zstd": 0,
+  "sorted": 0
+ },
+ "ladder": {
+  "text": {
+   "bytes": 1013668715,
+   "pickup": 257809105,
+   "pickup_raw": 1084599081,
+   "pickup_type": "large_string",
+   "fare": 72924667,
+   "payment": 8011403,
+   "day": {
+    "read": 332437708,
+    "seconds": 0.8563164850020257,
+    "answer": "[(145063, 17.415223454637037)]"
+   },
+   "year": {
+    "read": 74628603,
+    "seconds": 0.26313252199906856,
+    "answer": "[(48722602, 18.419375616472244)]"
+   }
+  },
+  "typed": {
+   "bytes": 1003206396,
+   "pickup": 253655295,
+   "pickup_raw": 371623792,
+   "pickup_type": "timestamp[us]",
+   "fare": 72924667,
+   "payment": 8011403,
+   "day": {
+    "read": 49613517,
+    "seconds": 0.20700492200194276,
+    "answer": "[(145063, 17.415223454637037)]"
+   },
+   "year": {
+    "read": 74628603,
+    "seconds": 0.21886138799891341,
+    "answer": "[(48722602, 18.41937561647323)]"
+   }
+  },
+  "zstd": {
+   "bytes": 818468134,
+   "pickup": 206291906,
+   "pickup_raw": 371627572,
+   "pickup_type": "timestamp[us]",
+   "fare": 59000863,
+   "payment": 5139511,
+   "day": {
+    "read": 39898836,
+    "seconds": 0.20504050900126458,
+    "answer": "[(145063, 17.415223454637037)]"
+   },
+   "year": {
+    "read": 60442655,
+    "seconds": 0.21656333600185462,
+    "answer": "[(48722602, 18.419375616474586)]"
+   }
+  },
+  "sorted": {
+   "bytes": 758742794,
+   "pickup": 110327875,
+   "pickup_raw": 354129626,
+   "pickup_type": "timestamp[us]",
+   "fare": 67163774,
+   "payment": 11130371,
+   "day": {
+    "read": 20000306,
+    "seconds": 0.1997884129996237,
+    "answer": "[(145063, 17.415223454636962)]"
+   },
+   "year": {
+    "read": 68343422,
+    "seconds": 0.22903386100006173,
+    "answer": "[(48722602, 18.419375616473257)]"
+   }
+  }
+ },
+ "one_column": {
+  "rows": 48722602,
+  "distinct": 6,
+  "values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "none": {
+   "plain": 389970465,
+   "dictionary": 9485599,
+   "runs": 193199
+  },
+  "zstd": {
+   "plain": 15231262,
+   "dictionary": 5371885,
+   "runs": 215785
+  },
+  "dictionary_gain": 41.11184385930714,
+  "runs_gain": 49.0975574407735,
+  "all_gain": 2018.491115378444
+ },
+ "pickup_march": {
+  "rows": 4145257,
+  "distinct": 1827891,
+  "plain": 95357422,
+  "dictionary": 92040625,
+  "distinct_share": 0.4409596316947297,
+  "dictionary_gain": 1.0360362285675484
+ },
+ "runs": {
+  "A1": {
+   "bytes": 692397095,
+   "share_of_legacy": 0.6830605352163799,
+   "pickup_type": "timestamp[us]",
+   "fare_type": "decimal128(9, 2)",
+   "payment_type_type": "int8",
+   "pickup": 66775261,
+   "fare": 69169626,
+   "row_groups": 377,
+   "day": {
+    "read": 3598094,
+    "seconds": 0.20222452999951201,
+    "answer": "[(145063, 17.41522345463695)]"
+   },
+   "year": {
+    "read": 70591354,
+    "seconds": 0.2400030520002474,
+    "answer": "[(48722602, 18.41937561647467)]"
+   }
+  },
+  "A2": {
+   "bytes": 694144321,
+   "share_of_legacy": 0.6847842009211067,
+   "pickup_type": "timestamp[us]",
+   "fare_type": "decimal128(9, 2)",
+   "payment_type_type": "int8",
+   "pickup": 66785261,
+   "fare": 69405807,
+   "row_groups": 405,
+   "day": {
+    "read": 3586524,
+    "seconds": 0.20679565699902014,
+    "answer": "[(145063, 17.41522345463695)]"
+   },
+   "year": {
+    "read": 70938377,
+    "seconds": 0.2483117960000527,
+    "answer": "[(48722602, 18.41937561647467)]"
+   }
+  },
+  "A3": {
+   "bytes": 634492916,
+   "share_of_legacy": 0.6259371593607879,
+   "pickup_type": "timestamp[ms]",
+   "fare_type": "decimal128(9, 2)",
+   "payment_type_type": "int8",
+   "pickup": 19266739,
+   "fare": 67660453,
+   "row_groups": 405,
+   "day": {
+    "read": 3179447,
+    "seconds": 0.20785928199984482,
+    "answer": "[(145063, 17.41522345463695)]"
+   },
+   "year": {
+    "read": 69508210,
+    "seconds": 0.2716735410031106,
+    "answer": "[(48722602, 18.41937561647467)]"
+   }
+  },
+  "B1": {
+   "bytes": 575817989,
+   "share_of_legacy": 0.5680534285799675,
+   "pickup_type": "timestamp[ms]",
+   "fare_type": "double",
+   "payment_type_type": "int8",
+   "pickup": 39751490,
+   "fare": 75548495,
+   "row_groups": 392,
+   "day": {
+    "read": 2215587,
+    "seconds": 0.2126693370009889,
+    "answer": "[(145063, 17.415223454637232)]"
+   },
+   "year": {
+    "read": 77430830,
+    "seconds": 0.23934099899997818,
+    "answer": "[(48722602, 18.419375616474742)]"
+   }
+  },
+  "B2": {
+   "bytes": 567101067,
+   "share_of_legacy": 0.5594540490479674,
+   "pickup_type": "timestamp[ms]",
+   "fare_type": "double",
+   "payment_type_type": "int16",
+   "pickup": 43535293,
+   "fare": 62041612,
+   "row_groups": 392,
+   "day": {
+    "read": 2183425,
+    "seconds": 0.16569096899911528,
+    "answer": "[(145063, 17.415223454636834)]"
+   },
+   "year": {
+    "read": 63923912,
+    "seconds": 0.3051070020010229,
+    "answer": "[(48722602, 18.4193756164748)]"
+   }
+  },
+  "B3": {
+   "bytes": 562917727,
+   "share_of_legacy": 0.5553271188802547,
+   "pickup_type": "timestamp[ms]",
+   "fare_type": "decimal128(9, 2)",
+   "payment_type_type": "int8",
+   "pickup": 26977662,
+   "fare": 61387295,
+   "row_groups": 392,
+   "day": {
+    "read": 1105265,
+    "seconds": 0.21947749700120767,
+    "answer": "[(145063, 17.41522345463695)]"
+   },
+   "year": {
+    "read": 62239263,
+    "seconds": 0.2478026429998863,
+    "answer": "[(48722602, 18.41937561647467)]"
+   }
+  }
+ },
+ "narrow": {
+  "A1": {
+   "VendorID": {
+    "before": 10353701,
+    "after": 5875475,
+    "type": "int8"
+   },
+   "payment_type": {
+    "before": 8011403,
+    "after": 10745957,
+    "type": "int8"
+   },
+   "RatecodeID": {
+    "before": 5955507,
+    "after": 9563538,
+    "type": "int8"
+   },
+   "passenger_count": {
+    "before": 10932894,
+    "after": 12907483,
+    "type": "int8"
+   },
+   "PULocationID": {
+    "before": 49312666,
+    "after": 37097116,
+    "type": "int16"
+   },
+   "DOLocationID": {
+    "before": 53331845,
+    "after": 39629695,
+    "type": "int16"
+   }
+  },
+  "A2": {
+   "VendorID": {
+    "before": 10353701,
+    "after": 5877139,
+    "type": "int8"
+   },
+   "payment_type": {
+    "before": 8011403,
+    "after": 10696928,
+    "type": "int8"
+   },
+   "RatecodeID": {
+    "before": 5955507,
+    "after": 9588301,
+    "type": "int8"
+   },
+   "passenger_count": {
+    "before": 10932894,
+    "after": 12942661,
+    "type": "int8"
+   },
+   "PULocationID": {
+    "before": 49312666,
+    "after": 37071228,
+    "type": "int16"
+   },
+   "DOLocationID": {
+    "before": 53331845,
+    "after": 39346663,
+    "type": "int16"
+   }
+  },
+  "A3": {
+   "VendorID": {
+    "before": 10353701,
+    "after": 6937050,
+    "type": "int8"
+   },
+   "payment_type": {
+    "before": 8011403,
+    "after": 11267910,
+    "type": "int8"
+   },
+   "RatecodeID": {
+    "before": 5955507,
+    "after": 10782676,
+    "type": "int8"
+   },
+   "passenger_count": {
+    "before": 10932894,
+    "after": 14279675,
+    "type": "int8"
+   },
+   "PULocationID": {
+    "before": 49312666,
+    "after": 36781202,
+    "type": "int16"
+   },
+   "DOLocationID": {
+    "before": 53331845,
+    "after": 39003668,
+    "type": "int16"
+   }
+  },
+  "B1": {
+   "VendorID": {
+    "before": 10353701,
+    "after": 205040,
+    "type": "int8"
+   },
+   "payment_type": {
+    "before": 8011403,
+    "after": 217740,
+    "type": "int8"
+   },
+   "RatecodeID": {
+    "before": 5955507,
+    "after": 3971293,
+    "type": "int8"
+   },
+   "passenger_count": {
+    "before": 10932894,
+    "after": 7270728,
+    "type": "int8"
+   },
+   "PULocationID": {
+    "before": 49312666,
+    "after": 36339909,
+    "type": "int16"
+   },
+   "DOLocationID": {
+    "before": 53331845,
+    "after": 38947352,
+    "type": "int16"
+   }
+  },
+  "B2": {
+   "VendorID": {
+    "before": 10353701,
+    "after": 207086,
+    "type": "int16"
+   },
+   "payment_type": {
+    "before": 8011403,
+    "after": 215962,
+    "type": "int16"
+   },
+   "RatecodeID": {
+    "before": 5955507,
+    "after": 4049646,
+    "type": "int16"
+   },
+   "passenger_count": {
+    "before": 10932894,
+    "after": 7339862,
+    "type": "int16"
+   },
+   "PULocationID": {
+    "before": 49312666,
+    "after": 36212406,
+    "type": "int16"
+   },
+   "DOLocationID": {
+    "before": 53331845,
+    "after": 38914302,
+    "type": "int16"
+   }
+  },
+  "B3": {
+   "VendorID": {
+    "before": 10353701,
+    "after": 6767184,
+    "type": "int8"
+   },
+   "payment_type": {
+    "before": 8011403,
+    "after": 5234365,
+    "type": "int8"
+   },
+   "RatecodeID": {
+    "before": 5955507,
+    "after": 4361117,
+    "type": "int8"
+   },
+   "passenger_count": {
+    "before": 10932894,
+    "after": 7473432,
+    "type": "int8"
+   },
+   "PULocationID": {
+    "before": 49312666,
+    "after": 36179528,
+    "type": "int16"
+   },
+   "DOLocationID": {
+    "before": 53331845,
+    "after": 38832631,
+    "type": "int16"
+   }
+  }
+ },
+ "width_alone": {
+  "snappy": {
+   "int64": 8205945,
+   "int8": 8166095
+  },
+  "zstd": {
+   "int64": 5371885,
+   "int8": 5332376
+  }
+ },
+ "runs_columns_that_differ": {
+  "A1": [],
+  "A2": [],
+  "A3": [],
+  "B1": [],
+  "B2": [],
+  "B3": []
+ },
+ "delta_march": {
+  "none": {
+   "plain": 33178149,
+   "dictionary": 30545315,
+   "delta": 11265198
+  },
+  "zstd": {
+   "plain": 5713103,
+   "dictionary": 9061560,
+   "delta": 2287415
+  }
+ },
+ "type_test": {
+  "legacy_passes": 0,
+  "runs_passing": 6,
+  "runs": 6
+ },
+ "decimal_float": {
+  "january_fares": 3475226,
+  "differ_after_pyarrow_cast": 494774,
+  "largest_difference": 1.1368683772161603e-13
+ },
+ "bench": {
+  "snappy": {
+   "bytes": 1003206396,
+   "fare": 72924667,
+   "day": {
+    "least": 0.01897709300101269,
+    "median": 0.020531521000521025,
+    "most": 0.0319007940015581
+   },
+   "year": {
+    "least": 0.024854909999703523,
+    "median": 0.027309139997669263,
+    "most": 0.03679844399812282
+   }
+  },
+  "zstd3": {
+   "bytes": 771975940,
+   "fare": 58933411,
+   "day": {
+    "least": 0.028137548000813695,
+    "median": 0.030824384000879945,
+    "most": 0.040740513999480754
+   },
+   "year": {
+    "least": 0.030236688002332812,
+    "median": 0.03456485700007761,
+    "most": 0.05231995099893538
+   }
+  }
+ },
+ "compute_io": {
+  "raw_bytes": 389780816,
+  "link_bytes_per_s_assumed": 125000000.0,
+  "snappy": {
+   "packed_bytes": 140236210,
+   "decompress_s": 0.3005801799990877,
+   "decompress_mb_s": 1296.7615363101554,
+   "link_s_assumed": 1.12188968
+  },
+  "zstd": {
+   "packed_bytes": 94084874,
+   "decompress_s": 0.4652627899995423,
+   "decompress_mb_s": 837.7648597266578,
+   "link_s_assumed": 0.752678992
+  }
+ },
+ "film5": {
+  "dictionary": {
+   "months": {
+    "2025-01": {
+     "rows": 3475226,
+     "distinct": 1672077,
+     "none": {
+      "plain": {
+       "bytes": 79944102,
+       "raw": 79944102,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 77751065,
+       "raw": 77751065,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 53343882,
+       "raw": 53343882,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.027432130015044742,
+     "whole_saves": 0.3327352404308701
+    },
+    "2025-02": {
+     "rows": 3577543,
+     "distinct": 1607109,
+     "none": {
+      "plain": {
+       "bytes": 82297788,
+       "raw": 82297788,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 79375365,
+       "raw": 79375365,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 54978649,
+       "raw": 54978649,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.03551034688805976,
+     "whole_saves": 0.3319547179080925
+    },
+    "2025-03": {
+     "rows": 4145257,
+     "distinct": 1827891,
+     "none": {
+      "plain": {
+       "bytes": 95357422,
+       "raw": 95357422,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 92040625,
+       "raw": 92040625,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 62595333,
+       "raw": 62595333,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "snappy": {
+      "plain": {
+       "bytes": 22048415,
+       "raw": 95357422,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 21853425,
+       "raw": 92040620,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 22282459,
+       "raw": 62595333,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole_over_plain": 1.0106150033914003
+     },
+     "zstd": {
+      "plain": {
+       "bytes": 12004518,
+       "raw": 95357422,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 12199155,
+       "raw": 92040620,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 16480594,
+       "raw": 62595333,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole_over_plain": 1.3728659493034205
+     },
+     "default_saves": 0.034782788066564985,
+     "whole_saves": 0.3435714631630876
+    },
+    "2025-04": {
+     "rows": 3970553,
+     "distinct": 1766454,
+     "none": {
+      "plain": {
+       "bytes": 91338596,
+       "raw": 91338596,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 87923677,
+       "raw": 87923677,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 59246288,
+       "raw": 59246288,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.03738746980520702,
+     "whole_saves": 0.35135538978505865
+    },
+    "2025-05": {
+     "rows": 4591845,
+     "distinct": 1920589,
+     "none": {
+      "plain": {
+       "bytes": 105630763,
+       "raw": 105630763,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 101811891,
+       "raw": 101811891,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 69361206,
+       "raw": 69361206,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.036153028639961615,
+     "whole_saves": 0.3433616871630474
+    },
+    "2025-06": {
+     "rows": 4322960,
+     "distinct": 1854492,
+     "none": {
+      "plain": {
+       "bytes": 99445381,
+       "raw": 99445381,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 96702944,
+       "raw": 96702944,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 66927134,
+       "raw": 66927134,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.02757731905114824,
+     "whole_saves": 0.3269960522349449
+    },
+    "2025-07": {
+     "rows": 3898963,
+     "distinct": 1810838,
+     "none": {
+      "plain": {
+       "bytes": 89691712,
+       "raw": 89691712,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 87161222,
+       "raw": 87161222,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 62768469,
+       "raw": 62768469,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.028213197669813672,
+     "whole_saves": 0.30017537183368737
+    },
+    "2025-08": {
+     "rows": 3574091,
+     "distinct": 1759406,
+     "none": {
+      "plain": {
+       "bytes": 82218392,
+       "raw": 82218392,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 79862544,
+       "raw": 79862544,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 59135247,
+       "raw": 59135247,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.028653540195726523,
+     "whole_saves": 0.28075403128779264
+    },
+    "2025-09": {
+     "rows": 4251015,
+     "distinct": 1830655,
+     "none": {
+      "plain": {
+       "bytes": 97790330,
+       "raw": 97790330,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 94939115,
+       "raw": 94939115,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 65158418,
+       "raw": 65158418,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.029156410454898807,
+     "whole_saves": 0.33369262584552073
+    },
+    "2025-10": {
+     "rows": 4428699,
+     "distinct": 1897097,
+     "none": {
+      "plain": {
+       "bytes": 101877773,
+       "raw": 101877773,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 97970800,
+       "raw": 97970800,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 66523370,
+       "raw": 66523370,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.03834961135241932,
+     "whole_saves": 0.3470276386979916
+    },
+    "2025-11": {
+     "rows": 4181444,
+     "distinct": 1826937,
+     "none": {
+      "plain": {
+       "bytes": 96189881,
+       "raw": 96189881,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 93243786,
+       "raw": 93243786,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 64238689,
+       "raw": 64238689,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 4,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.030627909811012266,
+     "whole_saves": 0.3321679127558126
+    },
+    "2025-12": {
+     "rows": 4305006,
+     "distinct": 1858364,
+     "none": {
+      "plain": {
+       "bytes": 99032360,
+       "raw": 99032360,
+       "encodings": [
+        "PLAIN",
+        "RLE"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "default": {
+       "bytes": 95816105,
+       "raw": 95816105,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      },
+      "whole": {
+       "bytes": 66714010,
+       "raw": 66714010,
+       "encodings": [
+        "PLAIN",
+        "RLE",
+        "RLE_DICTIONARY"
+       ],
+       "groups": 5,
+       "physical_type": "BYTE_ARRAY"
+      }
+     },
+     "default_saves": 0.0324768085906465,
+     "whole_saves": 0.326341309042822
+    }
+   },
+   "march": {
+    "rows": 4145257,
+    "distinct": 1827891,
+    "none": {
+     "plain": {
+      "bytes": 95357422,
+      "raw": 95357422,
+      "encodings": [
+       "PLAIN",
+       "RLE"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     },
+     "default": {
+      "bytes": 92040625,
+      "raw": 92040625,
+      "encodings": [
+       "PLAIN",
+       "RLE",
+       "RLE_DICTIONARY"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     },
+     "whole": {
+      "bytes": 62595333,
+      "raw": 62595333,
+      "encodings": [
+       "PLAIN",
+       "RLE",
+       "RLE_DICTIONARY"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     }
+    },
+    "snappy": {
+     "plain": {
+      "bytes": 22048415,
+      "raw": 95357422,
+      "encodings": [
+       "PLAIN",
+       "RLE"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     },
+     "default": {
+      "bytes": 21853425,
+      "raw": 92040620,
+      "encodings": [
+       "PLAIN",
+       "RLE",
+       "RLE_DICTIONARY"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     },
+     "whole": {
+      "bytes": 22282459,
+      "raw": 62595333,
+      "encodings": [
+       "PLAIN",
+       "RLE",
+       "RLE_DICTIONARY"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     },
+     "whole_over_plain": 1.0106150033914003
+    },
+    "zstd": {
+     "plain": {
+      "bytes": 12004518,
+      "raw": 95357422,
+      "encodings": [
+       "PLAIN",
+       "RLE"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     },
+     "default": {
+      "bytes": 12199155,
+      "raw": 92040620,
+      "encodings": [
+       "PLAIN",
+       "RLE",
+       "RLE_DICTIONARY"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     },
+     "whole": {
+      "bytes": 16480594,
+      "raw": 62595333,
+      "encodings": [
+       "PLAIN",
+       "RLE",
+       "RLE_DICTIONARY"
+      ],
+      "groups": 4,
+      "physical_type": "BYTE_ARRAY"
+     },
+     "whole_over_plain": 1.3728659493034205
+    },
+    "default_saves": 0.034782788066564985,
+    "whole_saves": 0.3435714631630876
+   },
+   "default_is_one_mebibyte": true,
+   "limit_bytes": 1048576,
+   "whole_saves_by_month": {
+    "least": 0.28075403128779264,
+    "most": 0.35135538978505865
+   },
+   "default_saves_by_month": {
+    "least": 0.027432130015044742,
+    "most": 0.03834961135241932
+   }
+  },
+  "sort": {
+   "before": {
+    "fare_amount": {
+     "bytes": 59000863,
+     "raw": 74015134,
+     "dictionary_pages": 885615,
+     "data_pages": 58115248,
+     "distinct": [
+      2257,
+      2351,
+      9815,
+      6568,
+      2277,
+      2372,
+      7911,
+      6944,
+      2407,
+      2357,
+      2631,
+      9099,
+      2341,
+      2540,
+      2501,
+      8908,
+      2662,
+      2857,
+      2705,
+      11410,
+      10523,
+      2780,
+      2658,
+      6677,
+      9841,
+      6357,
+      2705,
+      2699,
+      8816,
+      8473,
+      2715,
+      2879,
+      9071,
+      9427,
+      2686,
+      2616,
+      2630,
+      9066,
+      5303,
+      2543,
+      2681,
+      2426,
+      11356,
+      9199,
+      2566,
+      2472,
+      2559,
+      12343,
+      2590,
+      2791,
+      7373,
+      12508,
+      6666
+     ],
+     "group_rows": [
+      1048576,
+      1048576,
+      1048576,
+      329498,
+      1048576,
+      1048576,
+      1048576,
+      431815,
+      1048576,
+      1048576,
+      1048576,
+      999529,
+      1048576,
+      1048576,
+      1048576,
+      824825,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      397541,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      128656,
+      1048576,
+      1048576,
+      1048576,
+      753235,
+      1048576,
+      1048576,
+      1048576,
+      428363,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      56711,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      234395,
+      1048576,
+      1048576,
+      1048576,
+      1035716,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      110702
+     ],
+     "runs": 47448738,
+     "rows": 48722602,
+     "rows_in_runs_of_8_or_more": 907,
+     "dictionary_raw": 2247264,
+     "encodings": [
+      "PLAIN",
+      "RLE",
+      "RLE_DICTIONARY"
+     ],
+     "groups": 53,
+     "distinct_median": 2780,
+     "distinct_mean": 5300.1509433962265,
+     "bits_median": 12,
+     "index_bytes_at_bit_width": 76874844,
+     "bits_a_row_in_data_pages": 11.78391416780245
+    },
+    "payment_type": {
+     "bytes": 5139511,
+     "raw": 9034915,
+     "dictionary_pages": 2134,
+     "data_pages": 5137377,
+     "distinct": [
+      5,
+      4,
+      5,
+      1,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      6,
+      1,
+      1,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      5,
+      1,
+      1
+     ],
+     "group_rows": [
+      1048576,
+      1048576,
+      1048576,
+      329498,
+      1048576,
+      1048576,
+      1048576,
+      431815,
+      1048576,
+      1048576,
+      1048576,
+      999529,
+      1048576,
+      1048576,
+      1048576,
+      824825,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      397541,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      128656,
+      1048576,
+      1048576,
+      1048576,
+      753235,
+      1048576,
+      1048576,
+      1048576,
+      428363,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      56711,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      234395,
+      1048576,
+      1048576,
+      1048576,
+      1035716,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      110702
+     ],
+     "runs": 8987267,
+     "rows": 48722602,
+     "rows_in_runs_of_8_or_more": 32871500,
+     "dictionary_raw": 1544,
+     "encodings": [
+      "PLAIN",
+      "RLE",
+      "RLE_DICTIONARY"
+     ],
+     "groups": 53,
+     "distinct_median": 4,
+     "distinct_mean": 3.641509433962264,
+     "bits_median": 2,
+     "index_bytes_at_bit_width": 13227870,
+     "bits_a_row_in_data_pages": 1.4832329357122593
+    }
+   },
+   "after": {
+    "fare_amount": {
+     "bytes": 67163774,
+     "raw": 84411681,
+     "dictionary_pages": 1444093,
+     "data_pages": 65719681,
+     "distinct": [
+      9258,
+      7303,
+      7066,
+      5451,
+      7333,
+      7605,
+      7164,
+      6277,
+      7856,
+      7907,
+      8328,
+      8460,
+      8088,
+      8045,
+      8137,
+      7727,
+      8310,
+      8633,
+      11027,
+      11336,
+      6995,
+      9394,
+      8639,
+      8708,
+      8936,
+      5447,
+      8734,
+      8463,
+      8576,
+      8286,
+      8482,
+      9926,
+      10009,
+      7207,
+      8529,
+      8343,
+      8488,
+      8433,
+      3792,
+      8284,
+      8367,
+      10089,
+      10330,
+      7927,
+      11171,
+      10603,
+      9939,
+      10074,
+      10758,
+      11443,
+      11312,
+      9861,
+      5889
+     ],
+     "group_rows": [
+      1048576,
+      1048576,
+      1048576,
+      329498,
+      1048576,
+      1048576,
+      1048576,
+      431815,
+      1048576,
+      1048576,
+      1048576,
+      999529,
+      1048576,
+      1048576,
+      1048576,
+      824825,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      397541,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      128656,
+      1048576,
+      1048576,
+      1048576,
+      753235,
+      1048576,
+      1048576,
+      1048576,
+      428363,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      56711,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      234395,
+      1048576,
+      1048576,
+      1048576,
+      1035716,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      110702
+     ],
+     "runs": 47871811,
+     "rows": 48722602,
+     "rows_in_runs_of_8_or_more": 0,
+     "dictionary_raw": 3621960,
+     "encodings": [
+      "PLAIN",
+      "RLE",
+      "RLE_DICTIONARY"
+     ],
+     "groups": 53,
+     "distinct_median": 8460,
+     "distinct_mean": 8542.358490566037,
+     "bits_median": 14,
+     "index_bytes_at_bit_width": 83578931,
+     "bits_a_row_in_data_pages": 13.265255578920026
+    },
+    "payment_type": {
+     "bytes": 11130371,
+     "raw": 18238565,
+     "dictionary_pages": 2397,
+     "data_pages": 11127974,
+     "distinct": [
+      6,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      6,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+     ],
+     "group_rows": [
+      1048576,
+      1048576,
+      1048576,
+      329498,
+      1048576,
+      1048576,
+      1048576,
+      431815,
+      1048576,
+      1048576,
+      1048576,
+      999529,
+      1048576,
+      1048576,
+      1048576,
+      824825,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      397541,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      128656,
+      1048576,
+      1048576,
+      1048576,
+      753235,
+      1048576,
+      1048576,
+      1048576,
+      428363,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      56711,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      234395,
+      1048576,
+      1048576,
+      1048576,
+      1035716,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      110702
+     ],
+     "runs": 22469775,
+     "rows": 48722602,
+     "rows_in_runs_of_8_or_more": 7078434,
+     "dictionary_raw": 2136,
+     "encodings": [
+      "PLAIN",
+      "RLE",
+      "RLE_DICTIONARY"
+     ],
+     "groups": 53,
+     "distinct_median": 5,
+     "distinct_mean": 5.037735849056604,
+     "bits_median": 3,
+     "index_bytes_at_bit_width": 18270975,
+     "bits_a_row_in_data_pages": 2.9943276017976217
+    }
+   },
+   "sorted_with_the_blank_rows_last": {
+    "fare_amount": {
+     "bytes": 58976836,
+     "raw": 74020285,
+     "dictionary_pages": 886183,
+     "data_pages": 58090653,
+     "distinct": [
+      2257,
+      2351,
+      9815,
+      6568,
+      2279,
+      2370,
+      7913,
+      6945,
+      2407,
+      2359,
+      2629,
+      9098,
+      2343,
+      2539,
+      2500,
+      8907,
+      2662,
+      2856,
+      2705,
+      11409,
+      10523,
+      2779,
+      2658,
+      6679,
+      9839,
+      6359,
+      2704,
+      2704,
+      8815,
+      8473,
+      2719,
+      2875,
+      9072,
+      9426,
+      2691,
+      2610,
+      2630,
+      9062,
+      5299,
+      2547,
+      2680,
+      2424,
+      11359,
+      9194,
+      2569,
+      2473,
+      2557,
+      12338,
+      2591,
+      2795,
+      7370,
+      12509,
+      6663
+     ],
+     "group_rows": [
+      1048576,
+      1048576,
+      1048576,
+      329498,
+      1048576,
+      1048576,
+      1048576,
+      431815,
+      1048576,
+      1048576,
+      1048576,
+      999529,
+      1048576,
+      1048576,
+      1048576,
+      824825,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      397541,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      128656,
+      1048576,
+      1048576,
+      1048576,
+      753235,
+      1048576,
+      1048576,
+      1048576,
+      428363,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      56711,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      234395,
+      1048576,
+      1048576,
+      1048576,
+      1035716,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      110702
+     ],
+     "runs": 47582320,
+     "rows": 48722602,
+     "rows_in_runs_of_8_or_more": 8,
+     "dictionary_raw": 2247184,
+     "encodings": [
+      "PLAIN",
+      "RLE",
+      "RLE_DICTIONARY"
+     ],
+     "groups": 53,
+     "distinct_median": 2779,
+     "distinct_mean": 5299.962264150943,
+     "bits_median": 12,
+     "index_bytes_at_bit_width": 76874844,
+     "bits_a_row_in_data_pages": 11.784773071027693
+    },
+    "payment_type": {
+     "bytes": 5141700,
+     "raw": 9073519,
+     "dictionary_pages": 2134,
+     "data_pages": 5139566,
+     "distinct": [
+      5,
+      4,
+      5,
+      1,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      6,
+      1,
+      1,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      4,
+      5,
+      1,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      5,
+      1,
+      1
+     ],
+     "group_rows": [
+      1048576,
+      1048576,
+      1048576,
+      329498,
+      1048576,
+      1048576,
+      1048576,
+      431815,
+      1048576,
+      1048576,
+      1048576,
+      999529,
+      1048576,
+      1048576,
+      1048576,
+      824825,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      397541,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      128656,
+      1048576,
+      1048576,
+      1048576,
+      753235,
+      1048576,
+      1048576,
+      1048576,
+      428363,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      56711,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      234395,
+      1048576,
+      1048576,
+      1048576,
+      1035716,
+      1048576,
+      1048576,
+      1048576,
+      1048576,
+      110702
+     ],
+     "runs": 9127667,
+     "rows": 48722602,
+     "rows_in_runs_of_8_or_more": 32674047,
+     "dictionary_raw": 1544,
+     "encodings": [
+      "PLAIN",
+      "RLE",
+      "RLE_DICTIONARY"
+     ],
+     "groups": 53,
+     "distinct_median": 4,
+     "distinct_mean": 3.641509433962264,
+     "bits_median": 2,
+     "index_bytes_at_bit_width": 13227870,
+     "bits_a_row_in_data_pages": 1.4895715134425702
+    }
+   },
+   "blank_rows": [
+    {
+     "file": "yellow_tripdata_2025-01.parquet",
+     "rows": 3475226,
+     "blank": 540149,
+     "blank_in_the_last_rows": 540149,
+     "passenger_count_null": 540149,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-02.parquet",
+     "rows": 3577543,
+     "blank": 806937,
+     "blank_in_the_last_rows": 806937,
+     "passenger_count_null": 806937,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-03.parquet",
+     "rows": 4145257,
+     "blank": 916663,
+     "blank_in_the_last_rows": 916663,
+     "passenger_count_null": 916663,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-04.parquet",
+     "rows": 3970553,
+     "blank": 745730,
+     "blank_in_the_last_rows": 745730,
+     "passenger_count_null": 745730,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-05.parquet",
+     "rows": 4591845,
+     "blank": 1196176,
+     "blank_in_the_last_rows": 1196176,
+     "passenger_count_null": 1196176,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-06.parquet",
+     "rows": 4322960,
+     "blank": 1212946,
+     "blank_in_the_last_rows": 1212946,
+     "passenger_count_null": 1212946,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-07.parquet",
+     "rows": 3898963,
+     "blank": 1038755,
+     "blank_in_the_last_rows": 1038755,
+     "passenger_count_null": 1038755,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-08.parquet",
+     "rows": 3574091,
+     "blank": 886234,
+     "blank_in_the_last_rows": 886234,
+     "passenger_count_null": 886234,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-09.parquet",
+     "rows": 4251015,
+     "blank": 1067195,
+     "blank_in_the_last_rows": 1067195,
+     "passenger_count_null": 1067195,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-10.parquet",
+     "rows": 4428699,
+     "blank": 990887,
+     "blank_in_the_last_rows": 990887,
+     "passenger_count_null": 990887,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-11.parquet",
+     "rows": 4181444,
+     "blank": 1014740,
+     "blank_in_the_last_rows": 1014740,
+     "passenger_count_null": 1014740,
+     "blank_and_null_are_the_same_rows": true
+    },
+    {
+     "file": "yellow_tripdata_2025-12.parquet",
+     "rows": 4305006,
+     "blank": 1195482,
+     "blank_in_the_last_rows": 1195482,
+     "passenger_count_null": 1195482,
+     "blank_and_null_are_the_same_rows": true
+    }
+   ],
+   "blank_rows_total": 11611894,
+   "months_with_the_blank_rows_last": 12,
+   "fare": {
+    "grew": 8162911,
+    "grew_in_dictionary_pages": 558478,
+    "grew_in_data_pages": 7604433,
+    "grew_uncompressed": 10396547,
+    "index_bytes_at_bit_width_grew": 6704087,
+    "share_of_rows_that_begin_a_run": {
+     "before": 0.9738547625186356,
+     "after": 0.9825380631354622
+    },
+    "runs": {
+     "before": 47448738,
+     "after": 47871811,
+     "with_the_blank_rows_last": 47582320
+    },
+    "distinct_median": {
+     "before": 2780,
+     "after": 8460
+    },
+    "distinct_median_times": 3.0431654676258995,
+    "bits_median": {
+     "before": 12,
+     "after": 14
+    },
+    "bits_a_row_in_data_pages": {
+     "before": 11.78391416780245,
+     "after": 13.265255578920026
+    },
+    "share_of_rows_in_runs_of_8_or_more": {
+     "before": 1.861559035783844e-05,
+     "after": 0.0,
+     "with_the_blank_rows_last": 1.6419484328854194e-07
+    },
+    "share_of_rows_that_continue_a_run": {
+     "before": 0.026145237481364436,
+     "after": 0.017461936864537786
+    },
+    "groups": 53,
+    "groups_with_more_distinct": 33,
+    "groups_with_fewer_distinct": 20,
+    "with_the_blank_rows_last": 58976836,
+    "share_of_growth_gone_with_the_blank_rows_last": 1.0029434352524484
+   },
+   "payment": {
+    "grew": 5990860,
+    "grew_in_dictionary_pages": 263,
+    "grew_in_data_pages": 5990597,
+    "grew_uncompressed": 9203650,
+    "index_bytes_at_bit_width_grew": 5043105,
+    "share_of_rows_that_begin_a_run": {
+     "before": 0.18445786208216056,
+     "after": 0.4611776481067247
+    },
+    "runs": {
+     "before": 8987267,
+     "after": 22469775,
+     "with_the_blank_rows_last": 9127667
+    },
+    "distinct_median": {
+     "before": 4,
+     "after": 5
+    },
+    "distinct_median_times": 1.25,
+    "bits_median": {
+     "before": 2,
+     "after": 3
+    },
+    "bits_a_row_in_data_pages": {
+     "before": 1.4832329357122593,
+     "after": 2.9943276017976217
+    },
+    "share_of_rows_in_runs_of_8_or_more": {
+     "before": 0.6746663488949133,
+     "after": 0.14528029516978588,
+     "with_the_blank_rows_last": 0.6706137533459318
+    },
+    "share_of_rows_that_continue_a_run": {
+     "before": 0.8155421379178395,
+     "after": 0.5388223518932753
+    },
+    "groups": 53,
+    "groups_with_more_distinct": 41,
+    "groups_with_fewer_distinct": 1,
+    "with_the_blank_rows_last": 5141700,
+    "share_of_growth_gone_with_the_blank_rows_last": 0.9996346100559853
+   }
+  },
+  "plain_pickup": {
+   "text": 1120814500,
+   "timestamp": 389970542,
+   "rows": 48722602,
+   "text_bytes_a_value": 23.003995147878186,
+   "timestamp_bytes_a_value": 8.00389400385472
+  },
+  "pickup_pages": {
+   "text": {
+    "chunks": 53,
+    "with_a_dictionary_page": 53,
+    "dictionary_then_plain": 53
+   },
+   "typed": {
+    "chunks": 53,
+    "with_a_dictionary_page": 53,
+    "dictionary_then_plain": 53
+   }
+  },
+  "narrow_plain": {
+   "int64": {
+    "bytes": 389970465,
+    "raw": 389970465,
+    "encodings": [
+     "PLAIN",
+     "RLE"
+    ],
+    "groups": 47,
+    "physical_type": "INT64"
+   },
+   "int8": {
+    "bytes": 195040649,
+    "raw": 195040649,
+    "encodings": [
+     "PLAIN",
+     "RLE"
+    ],
+    "groups": 47,
+    "physical_type": "INT32"
+   },
+   "rows": 48722602,
+   "int64_bytes_a_value": 8.003892423479353,
+   "int8_bytes_a_value": 4.0030835996813146
+  },
+  "delta_order": {
+   "sorted": {
+    "none": {
+     "plain": 33178149,
+     "delta": 11265198,
+     "delta_saves": 0.6604633368787391
+    },
+    "zstd": {
+     "plain": 5713103,
+     "delta": 2287415,
+     "delta_saves": 0.5996195062473055
+    }
+   },
+   "file_order": {
+    "none": {
+     "plain": 33178149,
+     "delta": 17322046,
+     "delta_saves": 0.4779080050547726
+    },
+    "zstd": {
+     "plain": 16216000,
+     "delta": 16580362,
+     "delta_saves": -0.022469289590527852
+    }
+   },
+   "random": {
+    "none": {
+     "plain": 33178149,
+     "delta": 22472696,
+     "delta_saves": 0.32266577017301357
+    },
+    "zstd": {
+     "plain": 25926813,
+     "delta": 21785388,
+     "delta_saves": 0.15973521311701522
+    }
+   }
+  },
+  "groups_per_day": {
+   "B1": {
+    "files": 12,
+    "groups": 392,
+    "days": 369,
+    "groups_spanning_two_days": 0,
+    "second_group_of_a_day_in_one_file": 0
+   },
+   "B2": {
+    "files": 12,
+    "groups": 392,
+    "days": 369,
+    "groups_spanning_two_days": 0,
+    "second_group_of_a_day_in_one_file": 0
+   },
+   "B3": {
+    "files": 12,
+    "groups": 392,
+    "days": 369,
+    "groups_spanning_two_days": 0,
+    "second_group_of_a_day_in_one_file": 0
+   }
+  },
+  "order_in_days": {
+   "B1": {
+    "rows": 48722602,
+    "breaks": 0
+   },
+   "B2": {
+    "rows": 48722602,
+    "breaks": 365
+   },
+   "B2_blank_rows_apart": {
+    "rows": 48722602,
+    "breaks": 0
+   }
+  },
+  "threads": {
+   "duckdb_default": 16,
+   "by_count": {
+    "1": {
+     "day": {
+      "least": 267675413,
+      "median": 267675413,
+      "most": 267675413
+     },
+     "day_runs": [
+      267675413,
+      267675413,
+      267675413,
+      267675413,
+      267675413
+     ],
+     "year": 74628603,
+     "day_over_year": 3.5867670335461055
+    },
+    "4": {
+     "day": {
+      "least": 288995173,
+      "median": 289216707,
+      "most": 289460497
+     },
+     "day_runs": [
+      288995173,
+      288995173,
+      289216707,
+      289216707,
+      289460497
+     ],
+     "year": 74628603,
+     "day_over_year": 3.875413653395066
+    },
+    "8": {
+     "day": {
+      "least": 314379251,
+      "median": 315866513,
+      "most": 316820288
+     },
+     "day_runs": [
+      314379251,
+      314744654,
+      315866513,
+      316439894,
+      316820288
+     ],
+     "year": 74628603,
+     "day_over_year": 4.232512740456899
+    },
+    "16": {
+     "day": {
+      "least": 332437708,
+      "median": 344316940,
+      "most": 353448306
+     },
+     "day_runs": [
+      332437708,
+      341980012,
+      344316940,
+      352242851,
+      353448306
+     ],
+     "year": 74628603,
+     "day_over_year": 4.613739587219662
+    }
+   }
+  },
+  "again": {
+   "day": {
+    "A1": [
+     3598094,
+     3598094,
+     3598094,
+     3598094,
+     3598094
+    ],
+    "A2": [
+     3391787,
+     3586524,
+     3586524,
+     3586524,
+     3586524
+    ],
+    "A3": [
+     3179447,
+     3179447,
+     3179447,
+     3179447,
+     3179447,
+     3179447,
+     3179447,
+     3179447,
+     3179447,
+     3179447,
+     3179447,
+     4042251,
+     4042251,
+     4936051,
+     4936051
+    ],
+    "B1": [
+     2215587,
+     2215587,
+     2215587,
+     2215587,
+     2215587
+    ],
+    "B2": [
+     2183425,
+     2183425,
+     2183425,
+     2183425,
+     2183425
+    ],
+    "B3": [
+     1105265,
+     1105265,
+     1105265,
+     1105265,
+     1105265
+    ]
+   },
+   "ladder_day": {
+    "typed": [
+     49613517,
+     49613517,
+     49613517,
+     49613517,
+     49613517
+    ],
+    "zstd": [
+     39898836,
+     39898836,
+     39898836,
+     39898836,
+     39898836
+    ],
+    "sorted": [
+     20000306,
+     20000306,
+     20000306,
+     20000306,
+     20000306
+    ]
+   },
+   "bench_day": [
+    {
+     "snappy": {
+      "least": 0.016473097988637164,
+      "median": 0.01855047800927423,
+      "most": 0.021899372019106522
+     },
+     "zstd3": {
+      "least": 0.020596738992026076,
+      "median": 0.0270754829980433,
+      "most": 0.052518217999022454
+     }
+    },
+    {
+     "snappy": {
+      "least": 0.016816789022414014,
+      "median": 0.018225021980470046,
+      "most": 0.01897252697381191
+     },
+     "zstd3": {
+      "least": 0.02045318699674681,
+      "median": 0.025067964976187795,
+      "most": 0.02806871201028116
+     }
+    },
+    {
+     "snappy": {
+      "least": 0.016318908019457012,
+      "median": 0.018112460005795583,
+      "most": 0.019299656007206067
+     },
+     "zstd3": {
+      "least": 0.020636825007386506,
+      "median": 0.0230479649908375,
+      "most": 0.026242096995702013
+     }
+    }
+   ],
+   "unpack_s": [
+    0.2993232800217811,
+    0.30008995000389405,
+    0.3005979210138321,
+    0.3008338369836565,
+    0.30172502298955806,
+    0.3033354179933667,
+    0.3324742339900695
+   ],
+   "unpack_mb_s_best": 1302.2068178981485,
+   "bench_day_extra_ms": [
+    5,
+    7,
+    8
+   ]
+  },
+  "taken_from_the_passed_record": [
+   "bench.snappy.day.least",
+   "bench.snappy.day.median",
+   "bench.snappy.day.most",
+   "bench.snappy.year.least",
+   "bench.snappy.year.median",
+   "bench.snappy.year.most",
+   "bench.zstd3.day.least",
+   "bench.zstd3.day.median",
+   "bench.zstd3.day.most",
+   "bench.zstd3.year.least",
+   "bench.zstd3.year.median",
+   "bench.zstd3.year.most",
+   "compute_io.snappy.decompress_mb_s",
+   "compute_io.snappy.decompress_s",
+   "compute_io.zstd.decompress_mb_s",
+   "compute_io.zstd.decompress_s",
+   "day_legacy.answer",
+   "day_legacy.read",
+   "day_legacy.seconds",
+   "day_legacy.ten_runs.least",
+   "day_legacy.ten_runs.median",
+   "day_legacy.ten_runs.most",
+   "day_over_year",
+   "ladder.sorted.day.answer",
+   "ladder.sorted.day.read",
+   "ladder.sorted.day.seconds",
+   "ladder.sorted.year.answer",
+   "ladder.sorted.year.seconds",
+   "ladder.text.day.answer",
+   "ladder.text.day.read",
+   "ladder.text.day.seconds",
+   "ladder.text.year.answer",
+   "ladder.text.year.seconds",
+   "ladder.typed.day.answer",
+   "ladder.typed.day.read",
+   "ladder.typed.day.seconds",
+   "ladder.typed.year.answer",
+   "ladder.typed.year.seconds",
+   "ladder.zstd.day.answer",
+   "ladder.zstd.day.read",
+   "ladder.zstd.day.seconds",
+   "ladder.zstd.year.answer",
+   "ladder.zstd.year.seconds",
+   "range_legacy.answer",
+   "range_legacy.seconds",
+   "runs.A1.day.answer",
+   "runs.A1.day.read",
+   "runs.A1.day.seconds",
+   "runs.A1.year.answer",
+   "runs.A1.year.seconds",
+   "runs.A2.day.answer",
+   "runs.A2.day.read",
+   "runs.A2.day.seconds",
+   "runs.A2.year.answer",
+   "runs.A2.year.seconds",
+   "runs.A3.day.answer",
+   "runs.A3.day.read",
+   "runs.A3.day.seconds",
+   "runs.A3.year.answer",
+   "runs.A3.year.seconds",
+   "runs.B1.day.answer",
+   "runs.B1.day.read",
+   "runs.B1.day.seconds",
+   "runs.B1.year.answer",
+   "runs.B1.year.seconds",
+   "runs.B2.day.answer",
+   "runs.B2.day.read",
+   "runs.B2.day.seconds",
+   "runs.B2.year.answer",
+   "runs.B2.year.seconds",
+   "runs.B3.day.answer",
+   "runs.B3.day.read",
+   "runs.B3.day.seconds",
+   "runs.B3.year.answer",
+   "runs.B3.year.seconds",
+   "year_legacy.answer",
+   "year_legacy.seconds"
+  ],
+  "measured_again": {
+   "day_legacy/read": 333011089,
+   "day_legacy/seconds": 0.6066575389995705,
+   "day_legacy/answer": "[(145063, 17.415223454637037)]",
+   "day_legacy/ten_runs/least": 332437708,
+   "day_legacy/ten_runs/median": 333515748,
+   "day_legacy/ten_runs/most": 352301202,
+   "year_legacy/seconds": 0.12823553598718718,
+   "year_legacy/answer": "[(48722602, 18.419375616474923)]",
+   "range_legacy/seconds": 0.14458656799979508,
+   "range_legacy/answer": "[(145063, 17.415223454637037)]",
+   "day_over_year": 4.462244710650687,
+   "ladder/text/day/read": 332437708,
+   "ladder/text/day/seconds": 0.6631013410224114,
+   "ladder/text/day/answer": "[(145063, 17.415223454637037)]",
+   "ladder/text/year/seconds": 0.13155710400315002,
+   "ladder/text/year/answer": "[(48722602, 18.41937561647384)]",
+   "ladder/typed/day/read": 49613517,
+   "ladder/typed/day/seconds": 0.12333491398021579,
+   "ladder/typed/day/answer": "[(145063, 17.415223454637037)]",
+   "ladder/typed/year/seconds": 0.12828247097786516,
+   "ladder/typed/year/answer": "[(48722602, 18.419375616473655)]",
+   "ladder/zstd/day/read": 39898836,
+   "ladder/zstd/day/seconds": 0.12789984702249058,
+   "ladder/zstd/day/answer": "[(145063, 17.415223454637037)]",
+   "ladder/zstd/year/seconds": 0.13466111401794478,
+   "ladder/zstd/year/answer": "[(48722602, 18.419375616474444)]",
+   "ladder/sorted/day/read": 20000306,
+   "ladder/sorted/day/seconds": 0.12456587300403044,
+   "ladder/sorted/day/answer": "[(145063, 17.415223454636962)]",
+   "ladder/sorted/year/seconds": 0.13646097900345922,
+   "ladder/sorted/year/answer": "[(48722602, 18.419375616473815)]",
+   "runs/A1/day/read": 3598094,
+   "runs/A1/day/seconds": 0.11508351401425898,
+   "runs/A1/day/answer": "[(145063, 17.41522345463695)]",
+   "runs/A1/year/seconds": 0.1354812909848988,
+   "runs/A1/year/answer": "[(48722602, 18.41937561647467)]",
+   "runs/A2/day/read": 3586524,
+   "runs/A2/day/seconds": 0.11423240401200019,
+   "runs/A2/day/answer": "[(145063, 17.41522345463695)]",
+   "runs/A2/year/seconds": 0.1406728210276924,
+   "runs/A2/year/answer": "[(48722602, 18.41937561647467)]",
+   "runs/A3/day/read": 3179447,
+   "runs/A3/day/seconds": 0.1154488250031136,
+   "runs/A3/day/answer": "[(145063, 17.41522345463695)]",
+   "runs/A3/year/seconds": 0.14653777302009985,
+   "runs/A3/year/answer": "[(48722602, 18.41937561647467)]",
+   "runs/B1/day/read": 2215587,
+   "runs/B1/day/seconds": 0.11321986000984907,
+   "runs/B1/day/answer": "[(145063, 17.415223454637232)]",
+   "runs/B1/year/seconds": 0.139462591992924,
+   "runs/B1/year/answer": "[(48722602, 18.419375616474852)]",
+   "runs/B2/day/read": 2183425,
+   "runs/B2/day/seconds": 0.11371864302782342,
+   "runs/B2/day/answer": "[(145063, 17.415223454636834)]",
+   "runs/B2/year/seconds": 0.13341424299869686,
+   "runs/B2/year/answer": "[(48722602, 18.41937561647475)]",
+   "runs/B3/day/read": 1105265,
+   "runs/B3/day/seconds": 0.1114698409801349,
+   "runs/B3/day/answer": "[(145063, 17.41522345463695)]",
+   "runs/B3/year/seconds": 0.13287258899072185,
+   "runs/B3/year/answer": "[(48722602, 18.41937561647467)]",
+   "bench/snappy/day/least": 0.0165605710062664,
+   "bench/snappy/day/median": 0.017786631011404097,
+   "bench/snappy/day/most": 0.0196430420037359,
+   "bench/snappy/year/least": 0.022054613014915958,
+   "bench/snappy/year/median": 0.023207193007692695,
+   "bench/snappy/year/most": 0.02465980901615694,
+   "bench/zstd3/day/least": 0.01999905501725152,
+   "bench/zstd3/day/median": 0.02393578999908641,
+   "bench/zstd3/day/most": 0.02765202900627628,
+   "bench/zstd3/year/least": 0.02470768999774009,
+   "bench/zstd3/year/median": 0.026711459999205545,
+   "bench/zstd3/year/most": 0.028193142992677167,
+   "compute_io/snappy/decompress_s": 0.2733821230067406,
+   "compute_io/snappy/decompress_mb_s": 1425.7728768548243,
+   "compute_io/zstd/decompress_s": 0.30098536098375916,
+   "compute_io/zstd/decompress_mb_s": 1295.0158596617996
+  },
+  "moved_in_this_run": [
+   "bench.snappy.day.least",
+   "bench.snappy.day.median",
+   "bench.snappy.day.most",
+   "bench.snappy.year.least",
+   "bench.snappy.year.median",
+   "bench.snappy.year.most",
+   "bench.zstd3.day.least",
+   "bench.zstd3.day.median",
+   "bench.zstd3.day.most",
+   "bench.zstd3.year.least",
+   "bench.zstd3.year.median",
+   "bench.zstd3.year.most",
+   "compute_io.snappy.decompress_mb_s",
+   "compute_io.snappy.decompress_s",
+   "compute_io.zstd.decompress_mb_s",
+   "compute_io.zstd.decompress_s",
+   "day_legacy.read",
+   "day_legacy.seconds",
+   "day_legacy.ten_runs.least",
+   "day_legacy.ten_runs.median",
+   "day_legacy.ten_runs.most",
+   "day_over_year",
+   "ladder.sorted.day.seconds",
+   "ladder.sorted.year.answer",
+   "ladder.sorted.year.seconds",
+   "ladder.text.day.seconds",
+   "ladder.text.year.answer",
+   "ladder.text.year.seconds",
+   "ladder.typed.day.seconds",
+   "ladder.typed.year.answer",
+   "ladder.typed.year.seconds",
+   "ladder.zstd.day.seconds",
+   "ladder.zstd.year.answer",
+   "ladder.zstd.year.seconds",
+   "range_legacy.seconds",
+   "runs.A1.day.seconds",
+   "runs.A1.year.seconds",
+   "runs.A2.day.seconds",
+   "runs.A2.year.seconds",
+   "runs.A3.day.seconds",
+   "runs.A3.year.seconds",
+   "runs.B1.day.seconds",
+   "runs.B1.year.answer",
+   "runs.B1.year.seconds",
+   "runs.B2.day.seconds",
+   "runs.B2.year.answer",
+   "runs.B2.year.seconds",
+   "runs.B3.day.seconds",
+   "runs.B3.year.seconds",
+   "year_legacy.answer",
+   "year_legacy.seconds"
+  ]
+ }
+}

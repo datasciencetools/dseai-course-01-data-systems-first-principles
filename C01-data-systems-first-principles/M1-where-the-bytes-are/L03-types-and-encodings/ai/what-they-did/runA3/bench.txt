@@ -1,0 +1,9 @@
+# DSEAI · Course 1 · Lesson 3 — Types and encodings · AI trial run A3 · written by the agent, verbatim (only its machine's paths replaced: /data/tlc/, /work/trial)
+one day (old, text compare)                   297 ms   [(152910, 3727401.77, 5.0828)]
+one day (old, cast)                          2882 ms   [(152910, 3727401.77, 5.0828)]
+one day (new, range)                           48 ms   [(152910, Decimal('3727401.77'), 5.0828)]
+one day (new, ::DATE =)                        49 ms   [(152910, Decimal('3727401.77'), 5.0828)]
+whole year (old)                             2783 ms   [(48722573, 1311065762.14, 6.8429)]
+whole year (new)                              710 ms   [(48722573, Decimal('1311065762.14'), 6.8429)]
+busiest hour by zone, one week (old)         2778 ms   [(161, 18, 3475)]
+busiest hour by zone, one week (new)          144 ms   [(161, 18, 3475)]
