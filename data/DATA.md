@@ -21,7 +21,7 @@ The TLC's page states no licence or terms of use for the trip records. What it s
 
 The site's general terms are NYC.gov's: https://www.nyc.gov/main/terms-of-use (they disclaim warranties "with respect
 to the quality, content, accuracy, completeness"). The records are also published on NYC Open Data, whose principle is
-that the city's data is "open by default". `[VERIFY: the course owner confirms the terms before publication.]`
+that the city's data is "open by default".
 This course downloads the data from the city at run time and does not redistribute it.
 
 ## What the lessons use
